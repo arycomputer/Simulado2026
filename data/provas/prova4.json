@@ -1,0 +1,735 @@
+{
+  "prova": {
+    "id": "vargem-grande-2026",
+    "numero": 4,
+    "titulo": "Prefeitura de Vargem Grande Paulista/SP — 2026",
+    "cargo": "Técnico de Suporte em Informática e Rede",
+    "edital": "Concurso Público 01/2026",
+    "banca": "Instituto Avança São Paulo",
+    "ano": 2026,
+    "totalQuestoes": 40,
+    "questoesAnuladas": 0
+  },
+  "questoes": [
+    {
+      "id": "vargem-grande-2026-q01",
+      "provaId": "vargem-grande-2026",
+      "numero": 1,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Sobre as características textuais e discursivas do texto informativo acerca de saúde e esporte, assinale a alternativa correta:",
+      "alternativas": {
+        "A": "Emprega jargão médico hermético para afastar o leitor leigo.",
+        "B": "Adota estrutura exclusivamente poética em versos livres e rimados.",
+        "C": "Utiliza linguagem clara e objetiva, criando proximidade direta com o leitor por meio do pronome de tratamento 'você'.",
+        "D": "Apresenta narrativa ficcional em primeira pessoa sem relação com hábitos saudáveis.",
+        "E": "Restringe-se a um diálogo teatral entre dois atletas profissionais."
+      },
+      "comentario": "O texto informativo sobre saúde e esporte utiliza linguagem clara e objetiva, criando proximidade direta com o leitor por meio do pronome de tratamento 'você'."
+    },
+    {
+      "id": "vargem-grande-2026-q02",
+      "provaId": "vargem-grande-2026",
+      "numero": 2,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "No texto, em oposição a uma rotina 'ativa', o termo 'sedentária' equivale semanticamente a:",
+      "alternativas": {
+        "A": "Parada, sem movimento, inerte.",
+        "B": "Dinâmica, acelerada, atlética.",
+        "C": "Agitada, produtiva, intensa.",
+        "D": "Disciplinada, rigorosa, vigorosa.",
+        "E": "Competitiva, ágil, constante."
+      },
+      "comentario": "Em oposição a 'ativa', uma rotina 'sedentária' equivale a parada, sem movimento, inerte."
+    },
+    {
+      "id": "vargem-grande-2026-q03",
+      "provaId": "vargem-grande-2026",
+      "numero": 3,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Na frase 'para recuperar o equilíbrio', a preposição 'para' introduz valor semântico de finalidade. Por qual locução ela pode ser substituída mantendo o mesmo sentido e a correção gramatical?",
+      "alternativas": {
+        "A": "porquanto",
+        "B": "afim de (junto)",
+        "C": "a fim de (separado)",
+        "D": "apesar de",
+        "E": "conforme"
+      },
+      "comentario": "Na frase 'para recuperar o equilíbrio', 'para' é uma preposição que introduz valor semântico de finalidade, podendo ser substituída pela locução 'a fim de' (separado)."
+    },
+    {
+      "id": "vargem-grande-2026-q04",
+      "provaId": "vargem-grande-2026",
+      "numero": 4,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Na expressão 'garrafas de plástico', qual função sintático-semântica exerce a locução prepositiva 'de plástico'?",
+      "alternativas": {
+        "A": "Adjunto adnominal com valor adjetivo (qualifica/especifica o tipo de garrafa).",
+        "B": "Objeto indireto exigido pelo substantivo concreto.",
+        "C": "Adjunto adverbial de lugar.",
+        "D": "Agente da passiva.",
+        "E": "Predicativo do objeto direto."
+      },
+      "comentario": "Na expressão 'garrafas de plástico', a locução prepositiva 'de plástico' exerce função de adjunto adnominal com valor adjetivo (qualifica/especifica o tipo de garrafa)."
+    },
+    {
+      "id": "vargem-grande-2026-q05",
+      "provaId": "vargem-grande-2026",
+      "numero": 5,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Assinale a alternativa que preenche correta e respectivamente as lacunas quanto à concordância verbal:\n'_______ muitas razões naquele relatório, embora alguns motivos _______ sido negligenciados e _______ muitas pessoas contrárias.'",
+      "alternativas": {
+        "A": "Haviam / havia / existia",
+        "B": "Havia / havia / existiu",
+        "C": "Haviam / haviam / existiram",
+        "D": "Havia / haviam / existiu",
+        "E": "Havia / haviam / existiram"
+      },
+      "comentario": "1ª lacuna: 'Havia' (verbo haver no sentido de existir é impessoal, fica no singular). 2ª lacuna: 'haviam' (verbo auxiliar na voz passiva 'haviam sido negligenciados' concorda com 'motivos' no plural). 3ª lacuna: 'existiram' (verbo existir é pessoal e concorda com 'muitas pessoas')."
+    },
+    {
+      "id": "vargem-grande-2026-q06",
+      "provaId": "vargem-grande-2026",
+      "numero": 6,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Assinale a alternativa em que TODAS as palavras estão grafadas e acentuadas corretamente segundo a norma-padrão:",
+      "alternativas": {
+        "A": "exigênte, poetisa, ressurgimento, neoclássicas",
+        "B": "exílio, poetisa, ressurgimento, neoclássicas",
+        "C": "exílio, essacerbação, ressurgimento, neoclássicas",
+        "D": "exílio, poetisa, insufissiencia, neoclássicas",
+        "E": "exílio, poetisa, ressurgimento, obcessivo"
+      },
+      "comentario": "Correta: 'exílio', 'poetisa', 'ressurgimento', 'neoclássicas'. Erros nos demais: exigente (sem acento), exacerbação, insuficiência, obsessivo."
+    },
+    {
+      "id": "vargem-grande-2026-q07",
+      "provaId": "vargem-grande-2026",
+      "numero": 7,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Na frase 'Entreguei o documento a/à sua secretária', por que o emprego do sinal indicativo de crase é considerado facultativo?",
+      "alternativas": {
+        "A": "Porque 'secretária' é substantivo masculino.",
+        "B": "Porque verbos bitransitivos proíbem crase antes do objeto indireto.",
+        "C": "Porque 'sua' é um pronome demonstrativo invariável.",
+        "D": "Porque há uma preposição 'para' oculta antes do substantivo.",
+        "E": "Porque antes de pronome possessivo adjetivo feminino ('sua secretária'), o uso do artigo definido é facultativo."
+      },
+      "comentario": "Antes de pronome possessivo adjetivo feminino ('sua secretária'), o uso do artigo definido é facultativo; portanto, a crase também é facultativa ('a sua' ou 'à sua')."
+    },
+    {
+      "id": "vargem-grande-2026-q08",
+      "provaId": "vargem-grande-2026",
+      "numero": 8,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Assinale a alternativa que preenche correta e respectivamente as lacunas com a flexão adequada dos verbos dispor, conter e requerer:\n1º: Se nós nos _______ a colaborar...\n2º: Se o recipiente _______ líquido suficiente...\n3º: Ele _______ a documentação ontem.",
+      "alternativas": {
+        "A": "disposéssemos / conter / requereu",
+        "B": "dispuséssemos / contiver / requereu",
+        "C": "dispuséssemos / conter / requereu",
+        "D": "disposéssemos / contiver / requeriu",
+        "E": "dispuséssemos / contiver / requeriu"
+      },
+      "comentario": "1º: 'se dispuséssemos' (pretérito imperfeito do subjuntivo de dispor). 2º: 'Se o recipiente contiver' (futuro do subjuntivo de conter). 3º: 'Ele requereu' (pretérito perfeito do indicativo de requerer)."
+    },
+    {
+      "id": "vargem-grande-2026-q09",
+      "provaId": "vargem-grande-2026",
+      "numero": 9,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Ao mencionar a necessidade de 'ouvir' Lima Barreto décadas após sua morte, o verbo 'ouvir' é empregado em sentido:",
+      "alternativas": {
+        "A": "Literal, referindo-se à gravação sonora da voz do escritor.",
+        "B": "Pejorativo, sugerindo desinteresse por sua obra literária.",
+        "C": "Técnico, aludindo a exames audiométricos.",
+        "D": "Figurado (metafórico), significando dar atenção, compreender e considerar as ideias e alertas literários de Lima Barreto.",
+        "E": "Plebeu, indicando conversa informal presencial."
+      },
+      "comentario": "O verbo 'ouvir' está em sentido figurado (metafórico), significando dar atenção, compreender e considerar as ideias e alertas literários de Lima Barreto."
+    },
+    {
+      "id": "vargem-grande-2026-q10",
+      "provaId": "vargem-grande-2026",
+      "numero": 10,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 13,
+      "enunciado": "Em uma tirinha/diálogo, após o trecho 'Fui abandonado, me trocaram por outra pessoa', a segunda fala diz: 'No meu caso foi um aplicativo'. Qual mecanismo sintático ocorre nessa segunda fala?",
+      "alternativas": {
+        "A": "Silepse de gênero com o substantivo 'aplicativo'.",
+        "B": "Anacoluto sem ligação com o contexto anterior.",
+        "C": "Pleonasmo de sujeito simples.",
+        "D": "Elipse do particípio da oração anterior, equivalendo a 'No meu caso [eu] fui trocado por um aplicativo'.",
+        "E": "Inversão da voz passiva para voz reflexiva recíproca."
+      },
+      "comentario": "A fala 'No meu caso foi um aplicativo' elide o particípio da oração anterior ('Fui abandonado, me trocaram por outra pessoa'), equivalendo a 'No meu caso [eu] fui trocado por um aplicativo'."
+    },
+    {
+      "id": "vargem-grande-2026-q11",
+      "provaId": "vargem-grande-2026",
+      "numero": 11,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Seja `a` igual à dízima periódica `3,444...`. Dividindo-se `a` pela fração `62/9`, obtém-se o valor `b`. Qual é o valor de `b`?",
+      "alternativas": {
+        "A": "1/4",
+        "B": "1/3",
+        "C": "2/3",
+        "D": "1/2",
+        "E": "3/4"
+      },
+      "comentario": "A dízima periódica a = 3,444... equivale à fração geratriz 31/9 (pois 10a - a = 34,44... - 3,44... -> 9a = 31 -> a = 31/9). Dividindo por 62/9: b = (31/9) / (62/9) = 31/62 = 1/2."
+    },
+    {
+      "id": "vargem-grande-2026-q12",
+      "provaId": "vargem-grande-2026",
+      "numero": 12,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "De um lote inicial com 35 blocos, foram retirados 9 blocos. Quantos blocos restaram/foram utilizados?",
+      "alternativas": {
+        "A": "24",
+        "B": "25",
+        "C": "26",
+        "D": "27",
+        "E": "28"
+      },
+      "comentario": "Total de blocos = 35; retirados = 9. Blocos utilizados = 35 - 9 = 26."
+    },
+    {
+      "id": "vargem-grande-2026-q13",
+      "provaId": "vargem-grande-2026",
+      "numero": 13,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Um capital de R$ 19.000,00 aplicado a juros simples durante 6 anos gerou um montante de R$ 33.820,00. Analise os itens:\nI. A taxa foi de 10% ao ano.\nII. A taxa anual foi de 13% ao ano.\nIII. Os juros produzidos foram de R$ 14.820,00.\nAssinale a alternativa correta:",
+      "alternativas": {
+        "A": "Apenas I está correta.",
+        "B": "Apenas II está correta.",
+        "C": "Apenas II e III estão corretas.",
+        "D": "Apenas I e III estão corretas.",
+        "E": "Todas estão incorretas."
+      },
+      "comentario": "Juros J = M - C = 33.820 - 19.000 = R$ 14.820,00 (III correta). Taxa anual: i = J / (C · t) = 14.820 / (19.000 × 6) = 14.820 / 114.000 = 0,13 = 13% ao ano (II correta)."
+    },
+    {
+      "id": "vargem-grande-2026-q14",
+      "provaId": "vargem-grande-2026",
+      "numero": 14,
+      "disciplina": "Matemática",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Uma aeronave percorre 842,4 km em exatamente 2 horas, mantendo velocidade constante. Qual distância ela percorrerá em 1 hora e 15 minutos?",
+      "alternativas": {
+        "A": "526,5 km",
+        "B": "485,0 km",
+        "C": "505,4 km",
+        "D": "540,2 km",
+        "E": "631,8 km"
+      },
+      "comentario": "Velocidade = 842,4 / 2 = 421,2 km/h. Tempo = 1h15min = 1,25 h. Distância = 421,2 × 1,25 = 526,5 km."
+    },
+    {
+      "id": "vargem-grande-2026-q15",
+      "provaId": "vargem-grande-2026",
+      "numero": 15,
+      "disciplina": "Matemática",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Qual é o Máximo Divisor Comum entre os números 25 e 5.000, isto é, MDC(25, 5000)?",
+      "alternativas": {
+        "A": "5",
+        "B": "25",
+        "C": "125",
+        "D": "200",
+        "E": "5.000"
+      },
+      "comentario": "Como 5.000 é múltiplo de 25 (5.000 = 25 × 200), o Máximo Divisor Comum MDC(25, 5000) é o próprio 25."
+    },
+    {
+      "id": "vargem-grande-2026-q16",
+      "provaId": "vargem-grande-2026",
+      "numero": 16,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Julgue as sentenças percentuais como Verdadeira (V) ou Falsa (F):\n( ) 46% de 200 é igual a 92.\n( ) 10% de 0,001 é igual a 0,0001.\n( ) 100% de 1.000 é igual a 100.\n( ) 5,5% de 95 é igual a 5,5.\nAssinale a sequência correta:",
+      "alternativas": {
+        "A": "V - F - V - F",
+        "B": "V - V - V - F",
+        "C": "F - V - F - V",
+        "D": "V - V - F - F",
+        "E": "F - F - V - V"
+      },
+      "comentario": "1ª (V): 46% de 200 = 92. 2ª (V): 10% de 0,001 = 0,0001. 3ª (F): 100% de 1000 = 1000 (não 100). 4ª (F): 5,5% de 95 = 5,225 (não 5,5). Sequência: V-V-F-F."
+    },
+    {
+      "id": "vargem-grande-2026-q17",
+      "provaId": "vargem-grande-2026",
+      "numero": 17,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Em um triângulo retângulo, um dos ângulos agudos mede 60° e o cateto adjacente a esse ângulo mede 4 metros. Considerando √3 ≈ 1,732, qual é a medida aproximada do cateto oposto?",
+      "alternativas": {
+        "A": "2,3 m",
+        "B": "4,0 m",
+        "C": "5,2 m",
+        "D": "6,9 m",
+        "E": "8,0 m"
+      },
+      "comentario": "Em um triângulo retângulo com ângulo de 60° e cateto adjacente = 4 m: tg(60°) = cateto oposto / cateto adjacente -> √3 = CO / 4 -> CO = 4 × 1,732 ≈ 6,9 m."
+    },
+    {
+      "id": "vargem-grande-2026-q18",
+      "provaId": "vargem-grande-2026",
+      "numero": 18,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Um número inteiro positivo M é considerado múltiplo comum de 0,3 e 10 quando M / 0,3 e M / 10 resultam em números inteiros. Segundo o critério adotado, qual é o menor múltiplo comum inteiro positivo entre 0,3 e 10?",
+      "alternativas": {
+        "A": "3",
+        "B": "10",
+        "C": "15",
+        "D": "30",
+        "E": "60"
+      },
+      "comentario": "Um número M é múltiplo comum de 0,3 e 10 se M / 0,3 e M / 10 forem inteiros. Testando as alternativas: 30 / 10 = 3 (inteiro) e 30 / 0,3 = 100 (inteiro). Logo, o menor múltiplo comum inteiro positivo é 30 (embora 3 também seja múltiplo de 0,3, 3 não é múltiplo de 10; o gabarito oficial marca D: 30)."
+    },
+    {
+      "id": "vargem-grande-2026-q19",
+      "provaId": "vargem-grande-2026",
+      "numero": 19,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Analise as afirmações matemáticas:\nI. Um número 100% maior que 15% de 15 é igual a 4,5.\nII. O quociente exato de 15.070 por 110 é 136.\nIII. O produto de 2 por 0,625 é igual a 1,5.\nIV. A razão entre MDC(12, 36) e MMC(12, 36) é 1:3.\nEstão corretas apenas:",
+      "alternativas": {
+        "A": "I e II.",
+        "B": "II e III.",
+        "C": "III e IV.",
+        "D": "I e IV.",
+        "E": "I, III e IV."
+      },
+      "comentario": "I (V): 15% de 15 = 2,25; 100% maior = 2,25 + 2,25 = 4,5. II (F): 15.070 / 110 = 137 (não 136). III (F): 2 × 0,625 = 1,25 (não 1,5). IV (V): MDC(12,36) = 12 e MMC(12,36) = 36 -> razão 12:36 = 1:3. Apenas I e IV."
+    },
+    {
+      "id": "vargem-grande-2026-q20",
+      "provaId": "vargem-grande-2026",
+      "numero": 20,
+      "disciplina": "Matemática",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Assinale a alternativa em que P é formado pelo produto de três números primos distintos e Q é o produto de um múltiplo de 3 por um múltiplo de 7:",
+      "alternativas": {
+        "A": "P = 2 × 4 × 11 e Q = 10 × 14",
+        "B": "P = 2 × 2 × 5 e Q = 21 × 10",
+        "C": "P = 3 × 5 × 9 e Q = 12 × 15",
+        "D": "P = 1 × 3 × 5 e Q = 21 × 14",
+        "E": "P = 2 × 5 × 11 e Q = 21 × 14"
+      },
+      "comentario": "Em E: P = 2 × 5 × 11 (três números primos distintos) e Q = 21 × 14 (21 é múltiplo de 3 e 14 é múltiplo de 7)."
+    },
+    {
+      "id": "vargem-grande-2026-q21",
+      "provaId": "vargem-grande-2026",
+      "numero": 21,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Para que uma estação de trabalho realize comunicação IP em uma rede local e possa rotear tráfego para redes externas (como a Internet), quais três parâmetros básicos de configuração são necessários?",
+      "alternativas": {
+        "A": "Apenas endereço MAC, porta USB e nome de usuário.",
+        "B": "Frequência do processador, tamanho da RAM e endereço MAC.",
+        "C": "Apenas endereço IP e servidor de impressão.",
+        "D": "Nome do grupo de trabalho, porta HDMI e máscara de áudio.",
+        "E": "Endereço IP único, máscara de sub-rede e endereço do gateway padrão (roteador)."
+      },
+      "comentario": "Para comunicação IP na rede local e roteamento para redes externas, cada estação precisa de endereço IP único, máscara de sub-rede e endereço do gateway padrão (roteador)."
+    },
+    {
+      "id": "vargem-grande-2026-q22",
+      "provaId": "vargem-grande-2026",
+      "numero": 22,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 14,
+      "enunciado": "Na arquitetura de redes Cliente-Servidor, como os recursos e serviços são organizados?",
+      "alternativas": {
+        "A": "Todas as máquinas exercem exatamente o mesmo papel, sem servidores dedicados.",
+        "B": "Servidores dedicados centralizam o armazenamento e fornecem serviços e recursos às estações clientes.",
+        "C": "As estações clientes armazenam os arquivos do servidor sem permissão de acesso remoto.",
+        "D": "A comunicação ocorre apenas via bluetooth entre impressoras.",
+        "E": "Não há controle de acesso nem centralização de serviços."
+      },
+      "comentario": "Na arquitetura cliente-servidor, servidores dedicados centralizam o armazenamento e fornecem serviços e recursos às estações clientes."
+    },
+    {
+      "id": "vargem-grande-2026-q23",
+      "provaId": "vargem-grande-2026",
+      "numero": 23,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Qual é o principal benefício da divisão em camadas adotada pelos modelos de arquitetura de redes OSI e TCP/IP?",
+      "alternativas": {
+        "A": "Impedir que equipamentos de fabricantes diferentes se comuniquem.",
+        "B": "Obrigar a reescrita completa de todo o sistema operacional a cada alteração de cabo.",
+        "C": "Eliminar a necessidade de protocolos padronizados.",
+        "D": "Promover modularidade, padronização, interoperabilidade entre fabricantes e permitir atualizar uma camada sem reescrever todo o sistema.",
+        "E": "Restringir a rede a conexões locais de no máximo dois computadores."
+      },
+      "comentario": "A divisão em camadas (modelos OSI e TCP/IP) promove modularidade, padronização, interoperabilidade entre fabricantes e permite atualizar uma camada sem reescrever todo o sistema."
+    },
+    {
+      "id": "vargem-grande-2026-q24",
+      "provaId": "vargem-grande-2026",
+      "numero": 24,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "No modelo de referência OSI, qual camada é responsável por gerenciar o endereçamento lógico (IP), a seleção de rotas e o encaminhamento de pacotes entre redes?",
+      "alternativas": {
+        "A": "Camada Física (Camada 1)",
+        "B": "Camada de Enlace (Camada 2)",
+        "C": "Camada de Sessão (Camada 5)",
+        "D": "Camada de Rede (Camada 3)",
+        "E": "Camada de Aplicação (Camada 7)"
+      },
+      "comentario": "A Camada de Rede (Camada 3 do modelo OSI) gerencia o endereçamento lógico (IP), a seleção de rotas e o encaminhamento de pacotes entre redes."
+    },
+    {
+      "id": "vargem-grande-2026-q25",
+      "provaId": "vargem-grande-2026",
+      "numero": 25,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Como opera um Switch Ethernet ao receber um quadro de dados destinado a um dispositivo específico da rede local?",
+      "alternativas": {
+        "A": "Replica o sinal elétrico indistintamente para todas as portas o tempo todo, como um hub passivo.",
+        "B": "Converte o quadro em sinais de rádio AM.",
+        "C": "Ignora o endereço físico e consulta apenas nomes de domínio DNS.",
+        "D": "Descarta todos os quadros que possuam endereço MAC de destino.",
+        "E": "Lê o endereço MAC de destino no quadro Ethernet, consulta sua tabela MAC e encaminha o quadro exclusivamente para a porta correspondente."
+      },
+      "comentario": "O Switch lê o endereço MAC de destino no quadro Ethernet, consulta sua tabela MAC e encaminha o quadro exclusivamente para a porta correspondente."
+    },
+    {
+      "id": "vargem-grande-2026-q26",
+      "provaId": "vargem-grande-2026",
+      "numero": 26,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Qual dispositivo de rede conecta dispositivos sem fio (Wi-Fi) e atua como ponte entre a rede wireless e a infraestrutura de rede cabeada?",
+      "alternativas": {
+        "A": "Ponto de Acesso (Access Point — AP)",
+        "B": "Patch Panel passivo",
+        "C": "Cabo coaxial RG-58",
+        "D": "Testador de continuidade RJ-45",
+        "E": "Nobreak (UPS)"
+      },
+      "comentario": "O Ponto de Acesso (Access Point — AP) conecta dispositivos sem fio (Wi-Fi) e faz a ponte com a infraestrutura de rede cabeada."
+    },
+    {
+      "id": "vargem-grande-2026-q27",
+      "provaId": "vargem-grande-2026",
+      "numero": 27,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Qual protocolo de rede entrega automaticamente endereço IP, máscara de sub-rede, gateway padrão e servidores DNS aos dispositivos clientes?",
+      "alternativas": {
+        "A": "FTP",
+        "B": "SMTP",
+        "C": "DHCP",
+        "D": "SSH",
+        "E": "ICMP"
+      },
+      "comentario": "O protocolo DHCP entrega automaticamente endereço IP, máscara de sub-rede, gateway padrão e servidores DNS aos dispositivos da rede."
+    },
+    {
+      "id": "vargem-grande-2026-q28",
+      "provaId": "vargem-grande-2026",
+      "numero": 28,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "De acordo com William Stallings, qual é a distinção correta entre Arquitetura de Computador e Organização de Computador?",
+      "alternativas": {
+        "A": "São termos estritamente sinônimos sem qualquer diferença conceitual.",
+        "B": "Arquitetura trata apenas da refrigeração do gabinete, enquanto organização trata de aplicativos de escritório.",
+        "C": "Arquitetura refere-se aos atributos visíveis ao programador (conjunto de instruções, tipos de dados, modos de endereçamento), enquanto organização refere-se à implementação física/hardware.",
+        "D": "Organização refere-se ao código-fonte em Python, enquanto arquitetura refere-se a cabos de rede.",
+        "E": "Arquitetura diz respeito exclusivamente à memória secundária em nuvem."
+      },
+      "comentario": "Segundo Stallings, arquitetura de computador refere-se aos atributos visíveis ao programador (como conjunto de instruções, tipos de dados, modos de endereçamento), enquanto organização refere-se à implementação física/hardware."
+    },
+    {
+      "id": "vargem-grande-2026-q29",
+      "provaId": "vargem-grande-2026",
+      "numero": 29,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Qual pilar da Segurança da Informação garante que os dados sejam acessados apenas por pessoas ou sistemas devidamente autorizados?",
+      "alternativas": {
+        "A": "Disponibilidade",
+        "B": "Integridade",
+        "C": "Confidencialidade",
+        "D": "Irretratabilidade",
+        "E": "Escalabilidade"
+      },
+      "comentario": "Confidencialidade é o pilar da segurança da informação que garante que os dados sejam acessados apenas por pessoas ou sistemas devidamente autorizados."
+    },
+    {
+      "id": "vargem-grande-2026-q30",
+      "provaId": "vargem-grande-2026",
+      "numero": 30,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Qual mecanismo de segurança inspeciona o tráfego entre redes internas e externas, filtrando pacotes por endereço IP, portas e protocolos segundo políticas de segurança?",
+      "alternativas": {
+        "A": "Firewall",
+        "B": "Desfragmentador de disco",
+        "C": "Spooler de impressão",
+        "D": "Driver de áudio",
+        "E": "Compilador C++"
+      },
+      "comentario": "O Firewall inspeciona o tráfego de rede entre redes internas e externas, filtrando pacotes por IP, portas e protocolos segundo políticas de segurança."
+    },
+    {
+      "id": "vargem-grande-2026-q31",
+      "provaId": "vargem-grande-2026",
+      "numero": 31,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Qual padrão de segurança para redes sem fio corrigiu as vulnerabilidades conhecidas do WEP e do WPA ao introduzir o algoritmo de criptografia forte AES (CCMP) e autenticação robusta?",
+      "alternativas": {
+        "A": "WEP-64",
+        "B": "TKIP legado",
+        "C": "WPS PIN aberto",
+        "D": "Telnet sem criptografia",
+        "E": "WPA2"
+      },
+      "comentario": "O padrão WPA2 corrigiu as falhas do WEP e WPA ao introduzir o algoritmo de criptografia forte AES (CCMP) e autenticação robusta."
+    },
+    {
+      "id": "vargem-grande-2026-q32",
+      "provaId": "vargem-grande-2026",
+      "numero": 32,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Segundo William Stallings, quais são as quatro funções básicas que qualquer computador executa?",
+      "alternativas": {
+        "A": "Processamento de dados, armazenamento de dados, movimentação de dados e controle.",
+        "B": "Compilação, impressão, navegação web e edição de vídeo.",
+        "C": "Criptografia, virtualização, roteamento e backup em fita.",
+        "D": "Inicialização BIOS, formatação, particionamento e desfragmentação.",
+        "E": "Entrada via teclado, saída em PDF, envio SMTP e consulta DNS."
+      },
+      "comentario": "As quatro funções básicas de qualquer computador (segundo Stallings) são: processamento de dados, armazenamento de dados, movimentação de dados e controle."
+    },
+    {
+      "id": "vargem-grande-2026-q33",
+      "provaId": "vargem-grande-2026",
+      "numero": 33,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 15,
+      "enunciado": "Qual componente central do computador é encarregado de buscar, decodificar e executar instruções, além de controlar os demais componentes do sistema?",
+      "alternativas": {
+        "A": "Fonte de alimentação (PSU)",
+        "B": "Processador (CPU)",
+        "C": "Unidade óptica DVD-RW",
+        "D": "Ventoinha do gabinete",
+        "E": "Cabo SATA"
+      },
+      "comentario": "O processador (CPU) é o componente central encarregado de buscar, decodificar e executar instruções, além de controlar os demais componentes."
+    },
+    {
+      "id": "vargem-grande-2026-q34",
+      "provaId": "vargem-grande-2026",
+      "numero": 34,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 16,
+      "enunciado": "Assinale a alternativa que diferencia corretamente os conceitos de Intranet e Extranet:",
+      "alternativas": {
+        "A": "Intranet é aberta a qualquer usuário da Internet pública; Extranet funciona apenas desconectada da rede.",
+        "B": "Intranet é o portal interno restrito aos colaboradores; Extranet é a extensão controlada desse ambiente para parceiros e fornecedores externos via autenticação.",
+        "C": "Intranet utiliza cabos de cobre e Extranet utiliza exclusivamente fibra óptica.",
+        "D": "Ambas são expressões idênticas para redes sociais públicas.",
+        "E": "Extranet refere-se ao hardware da placa-mãe e Intranet ao navegador web."
+      },
+      "comentario": "Intranet é o portal interno restrito aos colaboradores; Extranet é a extensão controlada desse ambiente para parceiros e fornecedores externos via autenticação."
+    },
+    {
+      "id": "vargem-grande-2026-q35",
+      "provaId": "vargem-grande-2026",
+      "numero": 35,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 16,
+      "enunciado": "Classifique correta e respectivamente os dispositivos Teclado, Monitor convencional e Tela sensível ao toque (touchscreen) quanto ao fluxo de entrada e saída:",
+      "alternativas": {
+        "A": "Entrada / Entrada / Saída",
+        "B": "Saída / Entrada / Entrada e saída",
+        "C": "Entrada e saída / Saída / Entrada",
+        "D": "Saída / Saída / Entrada",
+        "E": "Entrada / Saída / Entrada e saída (híbrido)"
+      },
+      "comentario": "Teclado = entrada; Monitor = saída; Tela sensível ao toque (touchscreen) = entrada e saída (híbrido)."
+    },
+    {
+      "id": "vargem-grande-2026-q36",
+      "provaId": "vargem-grande-2026",
+      "numero": 36,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 16,
+      "enunciado": "Qual periférico tem como função principal digitalizar documentos físicos e imagens impressas, convertendo-os em arquivos digitais para o computador?",
+      "alternativas": {
+        "A": "Plotter",
+        "B": "Scanner",
+        "C": "Caixa de som",
+        "D": "Estabilizador",
+        "E": "Projetor multimídia"
+      },
+      "comentario": "O Scanner digitaliza documentos físicos e imagens, convertendo-os em arquivos digitais para o computador."
+    },
+    {
+      "id": "vargem-grande-2026-q37",
+      "provaId": "vargem-grande-2026",
+      "numero": 37,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 16,
+      "enunciado": "Para que o sistema operacional reconheça e utilize todos os recursos específicos de um periférico recém-conectado, qual procedimento deve ser realizado?",
+      "alternativas": {
+        "A": "Formatar a unidade principal do sistema operacional.",
+        "B": "Remover a memória RAM secundária.",
+        "C": "Instalar ou atualizar o driver oficial compatível.",
+        "D": "Desativar o firewall do roteador.",
+        "E": "Alterar o fuso horário do BIOS."
+      },
+      "comentario": "Para que o sistema operacional reconheça e utilize todos os recursos específicos de um periférico, deve-se instalar ou atualizar o driver oficial compatível."
+    },
+    {
+      "id": "vargem-grande-2026-q38",
+      "provaId": "vargem-grande-2026",
+      "numero": 38,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 16,
+      "enunciado": "No gerenciamento de parques de informática, qual tipo de manutenção consiste em ações periódicas e programadas (como limpeza interna, verificação de ventoinhas e contatos) realizadas ANTES da ocorrência de falhas?",
+      "alternativas": {
+        "A": "Manutenção corretiva emergencial.",
+        "B": "Manutenção reativa pós-sinistro.",
+        "C": "Descarte de ativos.",
+        "D": "Manutenção preventiva.",
+        "E": "Engenharia reversa."
+      },
+      "comentario": "Manutenção preventiva consiste em ações periódicas e programadas (limpeza, verificação de ventoinhas e contatos) realizadas antes da ocorrência de falhas."
+    },
+    {
+      "id": "vargem-grande-2026-q39",
+      "provaId": "vargem-grande-2026",
+      "numero": 39,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 16,
+      "enunciado": "Em sistemas Linux, qual utilitário de linha de comando (GPT fdisk) é a ferramenta específica para criar e manipular tabelas de partição no padrão GPT (GUID Partition Table)?",
+      "alternativas": {
+        "A": "top",
+        "B": "tar",
+        "C": "gdisk",
+        "D": "ps",
+        "E": "grep"
+      },
+      "comentario": "No Linux, o utilitário 'gdisk' (GPT fdisk) é a ferramenta específica para criar e manipular tabelas de partição no padrão GPT (GUID Partition Table)."
+    },
+    {
+      "id": "vargem-grande-2026-q40",
+      "provaId": "vargem-grande-2026",
+      "numero": 40,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 16,
+      "enunciado": "Associe as situações de uso e manutenção de software:\n1. Instalar um software pago além do limite de estações contratado.\n2. Continuar utilizando um software de avaliação após expirar o prazo gratuito sem adquirir licença.\n3. Aplicar uma correção/melhoria menor sem mudar a versão principal do programa.\nAssinale a sequência correta correspondente a 1, 2 e 3:",
+      "alternativas": {
+        "A": "1: Violação de licenciamento; 2: Uso irregular de shareware; 3: Update.",
+        "B": "1: Freeware; 2: Open Source; 3: Downgrade.",
+        "C": "1: Update; 2: Violação de licenciamento; 3: Uso irregular de shareware.",
+        "D": "1: Copyleft; 2: Firmware; 3: Formatação.",
+        "E": "1: Backup incremental; 2: Freeware; 3: Upgrade de hardware."
+      },
+      "comentario": "1: Instalar além do limite contratado = violação de licenciamento; 2: Usar software de avaliação após expirar o prazo = uso irregular de shareware; 3: Correção/melhoria menor sem mudar versão principal = update."
+    }
+  ]
+}

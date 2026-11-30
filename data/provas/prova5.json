@@ -1,0 +1,915 @@
+{
+  "prova": {
+    "id": "francisco-morato-2025",
+    "numero": 5,
+    "titulo": "Câmara Municipal de Francisco Morato/SP — 2025/2026",
+    "cargo": "Técnico em Informática",
+    "edital": "Concurso Público 01/2025",
+    "banca": "Instituto Avança São Paulo",
+    "ano": 2025,
+    "totalQuestoes": 50,
+    "questoesAnuladas": 1
+  },
+  "questoes": [
+    {
+      "id": "francisco-morato-2025-q01",
+      "provaId": "francisco-morato-2025",
+      "numero": 1,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "Na crônica 'Entrando pela cozinha', de Cristiana Moura, a partir de qual elemento central a autora constrói suas reflexões?",
+      "alternativas": {
+        "A": "De dados estatísticos sobre o mercado imobiliário paulista.",
+        "B": "De memórias afetivas e vivências pessoais na cozinha da família.",
+        "C": "De receitas gastronômicas industriais voltadas a restaurantes.",
+        "D": "De uma análise arquitetônica técnica sobre reformas hidráulicas.",
+        "E": "De notícias policiais ocorridas no bairro durante a década de 1980."
+      },
+      "comentario": "Na crônica 'Entrando pela cozinha', Cristiana Moura constrói suas reflexões a partir de memórias afetivas e vivências pessoais na cozinha da família."
+    },
+    {
+      "id": "francisco-morato-2025-q02",
+      "provaId": "francisco-morato-2025",
+      "numero": 2,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "No trecho 'perseverando na casa dos meus pais hoje e na minha', o vocábulo 'perseverando' tem o sentido de:",
+      "alternativas": {
+        "A": "Permanecendo, continuando, persistindo.",
+        "B": "Desistindo, abandonando, recuando.",
+        "C": "Hesitando, duvidando, temendo.",
+        "D": "Esquecendo, apagando, omitindo.",
+        "E": "Substituindo, trocando, encerrando."
+      },
+      "comentario": "No contexto ('perseverando na casa dos meus pais hoje e na minha'), 'perseverando' significa permanecendo, continuando, persistindo."
+    },
+    {
+      "id": "francisco-morato-2025-q03",
+      "provaId": "francisco-morato-2025",
+      "numero": 3,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "Em uma frase como 'O professor cuja casa foi reformada retornou às aulas', qual relação semântica é estabelecida pelo pronome relativo 'cuja'?",
+      "alternativas": {
+        "A": "Relação de tempo cronológico.",
+        "B": "Relação de posse ('a casa do professor').",
+        "C": "Relação de finalidade.",
+        "D": "Relação de concessão.",
+        "E": "Relação de comparação."
+      },
+      "comentario": "O pronome relativo 'cuja' estabelece relação semântica de posse ('a casa do professor')."
+    },
+    {
+      "id": "francisco-morato-2025-q04",
+      "provaId": "francisco-morato-2025",
+      "numero": 4,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "No enunciado 'Conversei com a filha da minha vizinha, que é muito inteligente', qual problema de clareza é gerado pelo emprego do pronome relativo 'que'?",
+      "alternativas": {
+        "A": "Pleonasmo vicioso por repetição do sujeito.",
+        "B": "Erro de concordância nominal com o adjetivo.",
+        "C": "Ambiguidade, porque o pronome relativo 'que' pode retomar tanto 'a filha' quanto 'minha vizinha'.",
+        "D": "Ausência de preposição obrigatória antes do pronome.",
+        "E": "Uso inadequado do modo imperativo."
+      },
+      "comentario": "Em 'a filha da minha vizinha, que é muito inteligente', o pronome relativo 'que' gera ambiguidade porque pode retomar tanto 'a filha' quanto 'minha vizinha'."
+    },
+    {
+      "id": "francisco-morato-2025-q05",
+      "provaId": "francisco-morato-2025",
+      "numero": 5,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "Assinale a alternativa em que a forma verbal no futuro do subjuntivo está conjugada CORRETAMENTE segundo a norma-padrão:",
+      "alternativas": {
+        "A": "Quando ele vir ao escritório amanhã... (verbo vir)",
+        "B": "Se nós compormos a equipe... (verbo compor)",
+        "C": "Assim que você revir o contrato... (verbo rever)",
+        "D": "Se você depuser na audiência... (verbo depor)",
+        "E": "Quando os técnicos preverem a falha... (verbo prever)"
+      },
+      "comentario": "Futuro do subjuntivo do verbo 'depor' (derivado de pôr): 'Se você depuser'. Erros nas demais: vier (vir), compusermos (compor), revir (rever), previrem (prever)."
+    },
+    {
+      "id": "francisco-morato-2025-q06",
+      "provaId": "francisco-morato-2025",
+      "numero": 6,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "Relacione os valores semânticos da preposição 'de' nas expressões abaixo:\n(i) falar de astronomia\n(ii) morrer de rir\n(iii) vir de patinete\n(iv) virão de uma fazenda\n\n(a) meio/instrumento | (b) assunto | (c) origem | (d) causa\nAssinale a sequência correta:",
+      "alternativas": {
+        "A": "i-a / ii-b / iii-c / iv-d",
+        "B": "i-b / ii-c / iii-a / iv-d",
+        "C": "i-c / ii-d / iii-b / iv-a",
+        "D": "i-d / ii-b / iii-a / iv-c",
+        "E": "i-b / ii-d / iii-a / iv-c"
+      },
+      "comentario": "(i) falar de astronomia = assunto (b); (ii) morrer de rir = causa (d); (iii) vir de patinete = meio/instrumento (a); (iv) virão de uma fazenda = origem (c). Sequência: i-b / ii-d / iii-a / iv-c."
+    },
+    {
+      "id": "francisco-morato-2025-q07",
+      "provaId": "francisco-morato-2025",
+      "numero": 7,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "O contraste proposital entre os termos 'mais' e 'menos' em uma mesma estrutura frasal configura qual figura de linguagem?",
+      "alternativas": {
+        "A": "Aliteração",
+        "B": "Metonímia",
+        "C": "Eufemismo",
+        "D": "Hipérbole",
+        "E": "Antítese"
+      },
+      "comentario": "O contraste entre 'mais' e 'menos' na mesma estrutura configura a figura de linguagem antítese (aproximação de ideias opostas)."
+    },
+    {
+      "id": "francisco-morato-2025-q08",
+      "provaId": "francisco-morato-2025",
+      "numero": 8,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "Na redação oficial e técnica, qual documento oficial destina-se a expor fatos, atividades realizadas, análises e resultados obtidos para embasar decisões administrativas?",
+      "alternativas": {
+        "A": "Atestado simples.",
+        "B": "Convite protocolar.",
+        "C": "Procuração particular.",
+        "D": "Bilhete informal.",
+        "E": "Relatório."
+      },
+      "comentario": "Relatório é o documento técnico oficial destinado a expor fatos, atividades, análises e resultados para embasar decisões administrativas."
+    },
+    {
+      "id": "francisco-morato-2025-q09",
+      "provaId": "francisco-morato-2025",
+      "numero": 9,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "Na charge em que se lê a referência a 'mercadorias danificadas pelo mau uso do produto' associada ao planeta Terra, qual é a crítica central apresentada?",
+      "alternativas": {
+        "A": "A baixa qualidade de embalagens plásticas em supermercados.",
+        "B": "A demora na entrega de encomendas postais.",
+        "C": "A falta de garantia estendida para eletrodomésticos.",
+        "D": "A ação humana predatória que destrói o meio ambiente.",
+        "E": "O excesso de feriados comerciais ao longo do ano."
+      },
+      "comentario": "A charge critica a ação humana predatória que destrói o meio ambiente ('mercadorias danificadas pelo mau uso do produto')."
+    },
+    {
+      "id": "francisco-morato-2025-q10",
+      "provaId": "francisco-morato-2025",
+      "numero": 10,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 17,
+      "enunciado": "Conforme o Manual de Redação da Presidência da República, quais atributos definem os princípios fundamentais da redação oficial?",
+      "alternativas": {
+        "A": "Clareza, precisão, objetividade, concisão, coesão, coerência e correção gramatical.",
+        "B": "Subjetividade poética, prolixidade e uso constante de gírias regionais.",
+        "C": "Ambiguidade intencional, informalidade e adjetivação excessiva.",
+        "D": "Linguagem hermética, arcaísmos jurídicos e ausência de impessoalidade.",
+        "E": "Estilo coloquial, opiniões pessoais e abreviações informais."
+      },
+      "comentario": "Conforme o Manual de Redação da Presidência da República, a redação oficial prima por clareza, precisão, objetividade, concisão, coesão, coerência e correção gramatical."
+    },
+    {
+      "id": "francisco-morato-2025-q11",
+      "provaId": "francisco-morato-2025",
+      "numero": 11,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Calcule o valor da expressão numérica `G = (8^(1/6))² + 3/2`:",
+      "alternativas": {
+        "A": "3/2",
+        "B": "5/2",
+        "C": "3",
+        "D": "7/2",
+        "E": "9/2"
+      },
+      "comentario": "Substituindo 8 = 2³: G = ((2³)^(1/6))² + 3/2 = (2^(3/6))² + 3/2 = (2^(1/2))² + 3/2 = 2¹ + 3/2 = 2 + 1,5 = 3,5 = 7/2."
+    },
+    {
+      "id": "francisco-morato-2025-q12",
+      "provaId": "francisco-morato-2025",
+      "numero": 12,
+      "disciplina": "Matemática",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Julgue os itens percentuais como Verdadeiro (V) ou Falso (F):\n( ) 40% de 1.000 é igual a 40.\n( ) Um aumento de 18% sobre 150 resulta em 177.\n( ) 0,1% de 1.000 é igual a 1.\n( ) 30% de 90 é igual a 25.\nAssinale a sequência correta:",
+      "alternativas": {
+        "A": "V - F - V - F",
+        "B": "F - V - F - V",
+        "C": "V - V - F - F",
+        "D": "F - F - V - V",
+        "E": "F - V - V - F"
+      },
+      "comentario": "1ª (F): 40% de 1000 = 400 (não 40). 2ª (V): 1,18 × 150 = 177. 3ª (V): 0,1% de 1000 = 0,001 × 1000 = 1. 4ª (F): 30% de 90 = 27 (não 25). Sequência: F - V - V - F."
+    },
+    {
+      "id": "francisco-morato-2025-q13",
+      "provaId": "francisco-morato-2025",
+      "numero": 13,
+      "disciplina": "Matemática",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Em uma empresa, o faturamento em 2023 foi de 4.800 unidades e em 2024 subiu para 6.240 unidades. Qual é a razão simplificada entre o resultado de 2024 e o de 2023?",
+      "alternativas": {
+        "A": "10:13",
+        "B": "13:10",
+        "C": "12:10",
+        "D": "15:11",
+        "E": "14:9"
+      },
+      "comentario": "Razão entre 2024 e 2023: 6.240 / 4.800 = 624 / 480. Dividindo ambos por 48: 624 / 48 = 13 e 480 / 48 = 10 -> 13:10."
+    },
+    {
+      "id": "francisco-morato-2025-q14",
+      "provaId": "francisco-morato-2025",
+      "numero": 14,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Um estudante obteve as seguintes notas em seis avaliações: 7, 8, 6, 10, 9 e 8. Qual foi a sua média aritmética?",
+      "alternativas": {
+        "A": "7,5",
+        "B": "7,8",
+        "C": "8,0",
+        "D": "8,2",
+        "E": "8,5"
+      },
+      "comentario": "Média = (7 + 8 + 6 + 10 + 9 + 8) / 6 = 48 / 6 = 8,0."
+    },
+    {
+      "id": "francisco-morato-2025-q15",
+      "provaId": "francisco-morato-2025",
+      "numero": 15,
+      "disciplina": "Matemática",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Qual é o Mínimo Múltiplo Comum entre 729 e 6.561, isto é, MMC(729, 6561)?",
+      "alternativas": {
+        "A": "6.561",
+        "B": "729",
+        "C": "2.187",
+        "D": "19.683",
+        "E": "59.049"
+      },
+      "comentario": "Note que 729 = 9³ e 6561 = 9⁴ = 729 × 9. Como 6561 é múltiplo de 729, o MMC(729, 6561) é o próprio 6561."
+    },
+    {
+      "id": "francisco-morato-2025-q16",
+      "provaId": "francisco-morato-2025",
+      "numero": 16,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Um capital de R$ 18.350,00 foi aplicado a juros simples durante 6 anos. Analise as afirmações:\nI. A uma taxa de 8% a.a., o montante é R$ 28.000,00.\nII. Se a taxa for de 11% a.a., o montante final será de R$ 30.461,00.\nIII. O montante de R$ 30.461,00 é compatível com a aplicação a 11% ao ano por 6 anos.\nAssinale a alternativa correta:",
+      "alternativas": {
+        "A": "Apenas I é verdadeira.",
+        "B": "Apenas I e II são verdadeiras.",
+        "C": "As afirmações II e III são compatíveis e verdadeiras.",
+        "D": "Apenas III é verdadeira.",
+        "E": "Todas são falsas."
+      },
+      "comentario": "Testando II (11% a.a.) e III (R$ 30.461,00): M = 18.350 × (1 + 0,11 × 6) = 18.350 × 1,66 = R$ 30.461,00. Ambas são compatíveis e verdadeiras."
+    },
+    {
+      "id": "francisco-morato-2025-q17",
+      "provaId": "francisco-morato-2025",
+      "numero": 17,
+      "disciplina": "Matemática",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Um navio navega a uma velocidade constante de 25 nós. Sabendo que 1 nó equivale a 1,852 km/h, qual distância em quilômetros ele percorrerá em 12 horas de viagem?",
+      "alternativas": {
+        "A": "463,0 km",
+        "B": "555,6 km",
+        "C": "520,4 km",
+        "D": "612,0 km",
+        "E": "498,5 km"
+      },
+      "comentario": "Velocidade em km/h = 25 × 1,852 = 46,3 km/h. Distância em 12h = 46,3 × 12 = 555,6 km."
+    },
+    {
+      "id": "francisco-morato-2025-q18",
+      "provaId": "francisco-morato-2025",
+      "numero": 18,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Resolva o sistema linear formado pelas equações:\n1,5x - y = 9\n3,5x + y = 21\nQuais são, respectivamente, os valores de x e y?",
+      "alternativas": {
+        "A": "x = 4 e y = -3",
+        "B": "x = 5 e y = 1,5",
+        "C": "x = 8 e y = 3",
+        "D": "x = 6 e y = 0",
+        "E": "x = 7 e y = 1,5"
+      },
+      "comentario": "Somando as duas equações: (1,5x - y) + (3,5x + y) = 9 + 21 -> 5x = 30 -> x = 6. Substituindo na 2ª: 3,5(6) + y = 21 -> 21 + y = 21 -> y = 0."
+    },
+    {
+      "id": "francisco-morato-2025-q19",
+      "provaId": "francisco-morato-2025",
+      "numero": 19,
+      "disciplina": "Matemática",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Os lados de um triângulo retângulo medem (x - 2), (x + 3) e a hipotenusa mede (x + 8). Qual é o perímetro desse triângulo?",
+      "alternativas": {
+        "A": "45",
+        "B": "48",
+        "C": "51",
+        "D": "54",
+        "E": "60"
+      },
+      "comentario": "Teorema de Pitágoras: (x + 8)² = (x + 3)² + (x - 2)² -> x² + 16x + 64 = (x² + 6x + 9) + (x² - 4x + 4) -> x² + 16x + 64 = 2x² + 2x + 13 -> x² - 14x - 51 = 0 -> (x - 17)(x + 3) = 0 -> x = 17. Lados: 20, 15 e 25. Perímetro = 20 + 15 + 25 = 60."
+    },
+    {
+      "id": "francisco-morato-2025-q20",
+      "provaId": "francisco-morato-2025",
+      "numero": 20,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Um arquivo possui exatamente 3.072 MB de tamanho. Considerando o padrão binário em que 1 GB = 1.024 MB, a quantos gigabytes (GB) corresponde esse arquivo?",
+      "alternativas": {
+        "A": "2 GB",
+        "B": "2,5 GB",
+        "C": "3 GB",
+        "D": "3,5 GB",
+        "E": "4 GB"
+      },
+      "comentario": "3.072 MB / 1.024 MB/GB = 3 GB."
+    },
+    {
+      "id": "francisco-morato-2025-q21",
+      "provaId": "francisco-morato-2025",
+      "numero": 21,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "Qual categoria de computadores caracteriza-se por sistemas de altíssima capacidade computacional projetados especificamente para simulações científicas, previsão climática e cálculos matemáticos intensivos?",
+      "alternativas": {
+        "A": "Microcomputadores domésticos",
+        "B": "Netbooks portáteis",
+        "C": "Supercomputadores",
+        "D": "Terminais burros",
+        "E": "Controladores embarcados simples"
+      },
+      "comentario": "Supercomputadores são sistemas de altíssima capacidade computacional projetados para simulações científicas, previsão climática e cálculos matemáticos intensivos."
+    },
+    {
+      "id": "francisco-morato-2025-q22",
+      "provaId": "francisco-morato-2025",
+      "numero": 22,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 18,
+      "enunciado": "No ciclo de instrução da CPU (Fetch-Decode-Execute), em que consiste a etapa de decodificação (Decode)?",
+      "alternativas": {
+        "A": "Interpretar a instrução buscada para determinar qual operação será executada.",
+        "B": "Desligar a fonte de alimentação após o término do programa.",
+        "C": "Imprimir o resultado diretamente em papel contínuo.",
+        "D": "Formatar a partição primária do disco rígido.",
+        "E": "Enviar pacotes UDP para o roteador padrão."
+      },
+      "comentario": "No ciclo de instrução da CPU (Fetch-Decode-Execute), a decodificação consiste em interpretar a instrução buscada para determinar qual operação será executada."
+    },
+    {
+      "id": "francisco-morato-2025-q23",
+      "provaId": "francisco-morato-2025",
+      "numero": 23,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "Qual componente físico é o circuito impresso principal do computador responsável por interligar o processador, a memória RAM, as unidades de armazenamento e os periféricos?",
+      "alternativas": {
+        "A": "Placa de captura HDMI",
+        "B": "Módulo de som PCI",
+        "C": "Controladora RAID externa",
+        "D": "Unidade de fita LTO",
+        "E": "Placa-mãe (motherboard)"
+      },
+      "comentario": "A placa-mãe (motherboard) é o circuito impresso principal que interliga processador, memória RAM, armazenamento e periféricos."
+    },
+    {
+      "id": "francisco-morato-2025-q24",
+      "provaId": "francisco-morato-2025",
+      "numero": 24,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "A limpeza física periódica de computadores para remoção de poeira acumulada evita superaquecimento e oxidação de componentes, sendo classificada como um procedimento clássico de:",
+      "alternativas": {
+        "A": "Manutenção corretiva emergencial.",
+        "B": "Virtualização de hardware.",
+        "C": "Overclocking térmico.",
+        "D": "Descarte eletrônico.",
+        "E": "Manutenção preventiva."
+      },
+      "comentario": "A limpeza física periódica para remoção de poeira evita superaquecimento e oxidação, sendo um procedimento clássico de manutenção preventiva."
+    },
+    {
+      "id": "francisco-morato-2025-q25",
+      "provaId": "francisco-morato-2025",
+      "numero": 25,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "Qual é o nome do software específico que permite ao sistema operacional comunicar-se com um componente de hardware e controlá-lo adequadamente?",
+      "alternativas": {
+        "A": "Planilha eletrônica",
+        "B": "Navegador web",
+        "C": "Driver de dispositivo",
+        "D": "Antivírus de assinatura",
+        "E": "Editor de texto"
+      },
+      "comentario": "Driver de dispositivo é o software específico que permite ao sistema operacional comunicar-se e controlar um componente de hardware."
+    },
+    {
+      "id": "francisco-morato-2025-q26",
+      "provaId": "francisco-morato-2025",
+      "numero": 26,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "Considere os seguintes 5 itens em uma bancada de manutenção de computadores e testes pós-desmontagem:\nI. Multímetro para testes elétricos\nII. Cabo SATA\nIII. Cabo de força\nIV. Cabo HDMI\nV. Pano sem fiapos para limpeza\nQuantos desses itens auxiliam efetivamente na bancada de manutenção e testes?",
+      "alternativas": {
+        "A": "Apenas 2 itens.",
+        "B": "Apenas 3 itens.",
+        "C": "Todos os 5 itens.",
+        "D": "Apenas 4 itens.",
+        "E": "Apenas 1 item."
+      },
+      "comentario": "Todos os 5 itens (multímetro para testes elétricos, cabos SATA, força e HDMI para testes/conexões e pano sem fiapos para limpeza) auxiliam na bancada de manutenção e testes pós-desmontagem."
+    },
+    {
+      "id": "francisco-morato-2025-q27",
+      "provaId": "francisco-morato-2025",
+      "numero": 27,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "Qual tecnologia/software converte imagens de documentos digitalizadas pelo Scanner em texto digital editável e pesquisável?",
+      "alternativas": {
+        "A": "OCR (Reconhecimento Óptico de Caracteres)",
+        "B": "DHCP (Dynamic Host Configuration Protocol)",
+        "C": "BIOS (Basic Input/Output System)",
+        "D": "RAID (Redundant Array of Independent Disks)",
+        "E": "DNS (Domain Name System)"
+      },
+      "comentario": "Softwares de OCR (Reconhecimento Óptico de Caracteres) convertem imagens digitalizadas pelo Scanner em texto editável e pesquisável."
+    },
+    {
+      "id": "francisco-morato-2025-q28",
+      "provaId": "francisco-morato-2025",
+      "numero": 28,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "Segundo a norma ANSI/TIA-568 de cabeamento estruturado, qual das alternativas cita um subsistema que NÃO existe na norma?",
+      "alternativas": {
+        "A": "Cabeamento circular",
+        "B": "Área de trabalho",
+        "C": "Cabeamento horizontal",
+        "D": "Backbone (cabeamento vertical)",
+        "E": "Sala de equipamentos e entrada de facilidades"
+      },
+      "comentario": "Segundo a norma ANSI/TIA-568, o cabeamento estruturado inclui área de trabalho, cabeamento horizontal, backbone, armário de telecomunicações, sala de equipamentos e entrada de facilidades — não existe 'cabeamento circular'."
+    },
+    {
+      "id": "francisco-morato-2025-q29",
+      "provaId": "francisco-morato-2025",
+      "numero": 29,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "Em uma rede local na qual todos os computadores estão conectados individualmente por cabos dedicados a um nó concentrador central (switch ou hub), qual topologia física está caracterizada?",
+      "alternativas": {
+        "A": "Topologia em Anel",
+        "B": "Topologia em Estrela",
+        "C": "Topologia em Barramento",
+        "D": "Topologia em Malha Total (Full Mesh)",
+        "E": "Topologia Linear Daisy-Chain"
+      },
+      "comentario": "A figura mostra todos os computadores conectados individualmente a um nó concentrador central (switch/hub), caracterizando a topologia em Estrela."
+    },
+    {
+      "id": "francisco-morato-2025-q30",
+      "provaId": "francisco-morato-2025",
+      "numero": 30,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "Para que um dispositivo participe fisicamente ou sem fio de uma rede de computadores, ele necessita obrigatoriamente de qual componente?",
+      "alternativas": {
+        "A": "Impressora multifuncional",
+        "B": "Leitor biométrico",
+        "C": "Drive óptico Blu-ray",
+        "D": "Interface/placa adaptadora de rede (NIC — cabeada ou wireless)",
+        "E": "Mesa digitalizadora"
+      },
+      "comentario": "Todo dispositivo que participa de uma rede de computadores necessita de uma interface/placa adaptadora de rede (NIC — cabeada ou wireless)."
+    },
+    {
+      "id": "francisco-morato-2025-q31",
+      "provaId": "francisco-morato-2025",
+      "numero": 31,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "Qual família de sistemas operacionais da Microsoft é voltada especificamente para servidores corporativos e gerenciamento de serviços de rede?",
+      "alternativas": {
+        "A": "Windows ME",
+        "B": "Windows Server",
+        "C": "MS-DOS 6.22",
+        "D": "Windows Phone",
+        "E": "Microsoft Bob"
+      },
+      "comentario": "Windows Server é a família de sistemas operacionais da Microsoft voltada para servidores e gerenciamento de serviços de rede."
+    },
+    {
+      "id": "francisco-morato-2025-q32",
+      "provaId": "francisco-morato-2025",
+      "numero": 32,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "No Prompt de Comando do Windows, qual comando exibe as configurações de endereço IP, máscara de sub-rede e gateway padrão dos adaptadores de rede?",
+      "alternativas": {
+        "A": "chkdsk",
+        "B": "defrag",
+        "C": "format",
+        "D": "dir",
+        "E": "ipconfig"
+      },
+      "comentario": "No Prompt de Comando do Windows, o comando 'ipconfig' exibe as configurações de endereço IP, máscara de sub-rede e gateway padrão dos adaptadores."
+    },
+    {
+      "id": "francisco-morato-2025-q33",
+      "provaId": "francisco-morato-2025",
+      "numero": 33,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 19,
+      "enunciado": "No shell do sistema operacional Linux, qual caractere exibido no final do prompt indica que a sessão pertence ao superusuário administrador ('root')?",
+      "alternativas": {
+        "A": "$",
+        "B": "#",
+        "C": "@",
+        "D": "&",
+        "E": "%"
+      },
+      "comentario": "No shell do Linux, o caractere '#' no final do prompt indica sessão do superusuário administrador ('root'), enquanto '$' indica usuário comum."
+    },
+    {
+      "id": "francisco-morato-2025-q34",
+      "provaId": "francisco-morato-2025",
+      "numero": 34,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Para devolver um arquivo excluído que está na Lixeira do Windows 11 diretamente ao seu local original de origem, clica-se com o botão direito sobre o item e seleciona-se a opção:",
+      "alternativas": {
+        "A": "Excluir permanentemente",
+        "B": "Renomear",
+        "C": "Fixar no Acesso Rápido",
+        "D": "Compactar para ZIP",
+        "E": "Restaurar"
+      },
+      "comentario": "Para devolver um arquivo excluído da Lixeira do Windows 11 ao seu local original, clica-se com o botão direito sobre ele e seleciona-se 'Restaurar'."
+    },
+    {
+      "id": "francisco-morato-2025-q35",
+      "provaId": "francisco-morato-2025",
+      "numero": 35,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "X",
+      "anulada": true,
+      "paginaPdf": 20,
+      "enunciado": "[QUESTÃO ANULADA PELA BANCA] — O enunciado original descrevia conceitos relacionados à disponibilidade e desempenho de sistemas, mas apresentou inconsistência técnica na formulação das alternativas, resultando em anulação oficial.",
+      "alternativas": {
+        "A": "Disponibilidade ininterrupta sem redundância física.",
+        "B": "Latência zero em redes WAN intercontinentais.",
+        "C": "Throughput infinito independente da largura de banda.",
+        "D": "Balanceamento passivo sem processamento de requisições.",
+        "E": "Alternativa anulada conforme gabarito oficial definitivo da banca."
+      },
+      "comentario": "QUESTÃO ANULADA (X) conforme gabarito oficial definitivo da banca (o enunciado descreve disponibilidade/desempenho, mas houve inconsistência técnica na formulação)."
+    },
+    {
+      "id": "francisco-morato-2025-q36",
+      "provaId": "francisco-morato-2025",
+      "numero": 36,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Qual termo de segurança da informação caracteriza o envio em massa de mensagens eletrônicas não solicitadas (sem autorização prévia dos destinatários)?",
+      "alternativas": {
+        "A": "Backup",
+        "B": "Patch",
+        "C": "Proxy",
+        "D": "Cookie",
+        "E": "Spam"
+      },
+      "comentario": "Spam caracteriza-se pelo envio em massa de mensagens eletrônicas não solicitadas (sem autorização dos destinatários)."
+    },
+    {
+      "id": "francisco-morato-2025-q37",
+      "provaId": "francisco-morato-2025",
+      "numero": 37,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Assinale a alternativa que apresenta um termo que NÃO é um conceito válido ou padrão na terminologia criptográfica:",
+      "alternativas": {
+        "A": "Chave Pública",
+        "B": "Chave Privada",
+        "C": "Chave Simétrica",
+        "D": "Chave Desprotegida",
+        "E": "Chave Secreta"
+      },
+      "comentario": "'Chave Desprotegida' não é um conceito válido/padrão da terminologia criptográfica (utiliza-se chave pública, privada, simétrica ou secreta)."
+    },
+    {
+      "id": "francisco-morato-2025-q38",
+      "provaId": "francisco-morato-2025",
+      "numero": 38,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Qual categoria de software é aquela cujos direitos são reservados ao fabricante, exigindo licença paga e restringindo cópia, redistribuição ou acesso ao código-fonte?",
+      "alternativas": {
+        "A": "Software Livre (GPL)",
+        "B": "Domínio Público",
+        "C": "Software Proprietário",
+        "D": "Código Aberto Permissivo (MIT)",
+        "E": "Freeware de código aberto"
+      },
+      "comentario": "Software Proprietário é aquele cujos direitos são reservados ao fabricante, exigindo licença paga e restringindo cópia, redistribuição ou acesso ao código-fonte."
+    },
+    {
+      "id": "francisco-morato-2025-q39",
+      "provaId": "francisco-morato-2025",
+      "numero": 39,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "No Linux, qual é o comando tradicional de linha de comando utilizado para criar, listar e manipular partições de disco?",
+      "alternativas": {
+        "A": "fdisk",
+        "B": "chmod",
+        "C": "passwd",
+        "D": "grep",
+        "E": "curl"
+      },
+      "comentario": "No Linux, o comando tradicional para criar, listar e manipular partições de disco é o 'fdisk'."
+    },
+    {
+      "id": "francisco-morato-2025-q40",
+      "provaId": "francisco-morato-2025",
+      "numero": 40,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Qual formato de documento preserva fielmente o layout, fontes e imagens em qualquer plataforma, oferecendo tamanho compacto e proteção contra edição casual?",
+      "alternativas": {
+        "A": "TXT (Texto puro)",
+        "B": "CSV (Valores separados por vírgula)",
+        "C": "PDF (Portable Document Format)",
+        "D": "BMP (Bitmap sem compressão)",
+        "E": "INI (Arquivo de configuração)"
+      },
+      "comentario": "O formato PDF (Portable Document Format) preserva fielmente o layout, fontes e imagens em qualquer plataforma, com tamanho compacto e proteção contra edição casual."
+    },
+    {
+      "id": "francisco-morato-2025-q41",
+      "provaId": "francisco-morato-2025",
+      "numero": 41,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Qual categoria de soluções oferece ferramentas de produtividade, edição de documentos e colaboração diretamente pelo navegador web, substituindo softwares desktop tradicionais?",
+      "alternativas": {
+        "A": "Drivers de kernel em modo texto",
+        "B": "Sites de aplicações (Web Apps / SaaS)",
+        "C": "Sistemas de arquivos NTFS locais",
+        "D": "Bootloaders MBR",
+        "E": "Cabos crossover"
+      },
+      "comentario": "Sites de aplicações (Web Apps / SaaS) oferecem ferramentas de produtividade, edição e colaboração diretamente pelo navegador, substituindo softwares desktop tradicionais."
+    },
+    {
+      "id": "francisco-morato-2025-q42",
+      "provaId": "francisco-morato-2025",
+      "numero": 42,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Qual é o protocolo padrão da pilha TCP/IP dedicado especificamente à transferência de arquivos entre cliente e servidor?",
+      "alternativas": {
+        "A": "SMTP",
+        "B": "DNS",
+        "C": "ICMP",
+        "D": "FTP (File Transfer Protocol)",
+        "E": "ARP"
+      },
+      "comentario": "FTP (File Transfer Protocol) é o protocolo padrão da pilha TCP/IP dedicado à transferência de arquivos entre cliente e servidor."
+    },
+    {
+      "id": "francisco-morato-2025-q43",
+      "provaId": "francisco-morato-2025",
+      "numero": 43,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Como é denominado o acesso controlado de usuários externos (clientes, fornecedores e parceiros) a partes específicas da rede ou sistema interno da organização via Internet?",
+      "alternativas": {
+        "A": "Extranet",
+        "B": "Intranet exclusivamente local",
+        "C": "Loopback",
+        "D": "Broadcast",
+        "E": "BIOS"
+      },
+      "comentario": "Extranet é o acesso controlado de usuários externos (clientes, fornecedores, parceiros) a partes específicas da rede/sistema interno da organização via internet."
+    },
+    {
+      "id": "francisco-morato-2025-q44",
+      "provaId": "francisco-morato-2025",
+      "numero": 44,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Quais duas linguagens listadas abaixo são oficialmente suportadas pela plataforma .NET, desenvolvida pela Microsoft?",
+      "alternativas": {
+        "A": "PHP e Ruby",
+        "B": "Kotlin e Swift",
+        "C": "Pascal e Prolog",
+        "D": "C# e Visual Basic (.NET)",
+        "E": "Perl e Lua"
+      },
+      "comentario": "C# e Visual Basic (.NET) são linguagens oficialmente suportadas pela plataforma .NET, desenvolvida pela Microsoft."
+    },
+    {
+      "id": "francisco-morato-2025-q45",
+      "provaId": "francisco-morato-2025",
+      "numero": 45,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 20,
+      "enunciado": "Considere o trecho de código em que todas as variáveis são inteiras (`int`):\n```c\nif (R > 10) {\n    X = R * 2;\n}\n```\nQual estrutura de controle caracteriza esse bloco sem cláusula `else`?",
+      "alternativas": {
+        "A": "Estrutura de desvio condicional simples.",
+        "B": "Estrutura de repetição pós-testada (do-while).",
+        "C": "Estrutura de repetição contada (for).",
+        "D": "Estrutura de seleção múltipla encadeada (switch-case).",
+        "E": "Estrutura recursiva infinita."
+      },
+      "comentario": "O bloco 'if (R > 10) { ... }' sem cláusula 'else' caracteriza uma estrutura de desvio condicional simples. Todas as variáveis são inteiras (int)."
+    },
+    {
+      "id": "francisco-morato-2025-q46",
+      "provaId": "francisco-morato-2025",
+      "numero": 46,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 21,
+      "enunciado": "Em PHP (assim como em C#, C e Java), em instruções como `$nome = 'Ana'; $idade = 43;`, qual é a função do símbolo `=` simples?",
+      "alternativas": {
+        "A": "Operador lógico de negação.",
+        "B": "Operador de comparação estrita de tipos.",
+        "C": "Operador de resto da divisão.",
+        "D": "Operador de concatenação de strings.",
+        "E": "Operador de atribuição, armazenando valores nas variáveis."
+      },
+      "comentario": "Em PHP (assim como em C#, C e Java), o símbolo '=' simples atua como operador de atribuição, armazenando valores nas variáveis $nome e $idade."
+    },
+    {
+      "id": "francisco-morato-2025-q47",
+      "provaId": "francisco-morato-2025",
+      "numero": 47,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 21,
+      "enunciado": "Analise o seguinte script PHP:\n```php\n<?php\n$idade = 43;\nif ($idade >= 18) {\n    echo 'Você é maior de idade.';\n} else {\n    echo 'Você é menor de idade.';\n}\n?>\n```\nQual será a saída exibida na execução desse script?",
+      "alternativas": {
+        "A": "Você é menor de idade.",
+        "B": "Erro de sintaxe na linha do if.",
+        "C": "Você é maior de idade.",
+        "D": "43",
+        "E": "Nenhuma saída será exibida."
+      },
+      "comentario": "Como $idade = 43 e a condição ($idade >= 18) é verdadeira, o script executará o bloco 'if', exibindo: 'Você é maior de idade.'."
+    },
+    {
+      "id": "francisco-morato-2025-q48",
+      "provaId": "francisco-morato-2025",
+      "numero": 48,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 21,
+      "enunciado": "Na lógica booleana e em consultas SQL/MySQL, qual operador lógico representa a conjunção ('E' lógico)?",
+      "alternativas": {
+        "A": "OR",
+        "B": "AND",
+        "C": "NOT",
+        "D": "XOR",
+        "E": "LIKE"
+      },
+      "comentario": "Na lógica booleana e em SQL/MySQL, o operador de conjunção ('E' lógico) é o AND (OR é disjunção, NOT é negação e XOR é disjunção exclusiva)."
+    },
+    {
+      "id": "francisco-morato-2025-q49",
+      "provaId": "francisco-morato-2025",
+      "numero": 49,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 21,
+      "enunciado": "Considere a instrução DDL SQL:\n```sql\nCREATE TABLE FUNCIONARIO (\n    CODFUN INTEGER NOT NULL PRIMARY KEY,\n    NOMEFUN VARCHAR(80) NOT NULL,\n    CARGO VARCHAR(40)\n);\n```\nA qual coluna a restrição de chave primária (`PRIMARY KEY`) está aplicada explicitamente?",
+      "alternativas": {
+        "A": "FUNCIONARIO",
+        "B": "NOMEFUN",
+        "C": "CARGO",
+        "D": "CODFUN",
+        "E": "INTEGER"
+      },
+      "comentario": "Na instrução DDL apresentada, a restrição PRIMARY KEY está aplicada explicitamente à coluna CODFUN ('CODFUN INTEGER NOT NULL PRIMARY KEY')."
+    },
+    {
+      "id": "francisco-morato-2025-q50",
+      "provaId": "francisco-morato-2025",
+      "numero": 50,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 21,
+      "enunciado": "No Microsoft Access, qual objeto de banco de dados permite pesquisar, filtrar, ordenar e relacionar dados armazenados nas tabelas?",
+      "alternativas": {
+        "A": "Macro de áudio",
+        "B": "Consulta (Query)",
+        "C": "Slide Mestre",
+        "D": "Planilha Dinâmica isolada",
+        "E": "Tabela de Roteamento IP"
+      },
+      "comentario": "No Microsoft Access, uma Consulta (Query) é um objeto que permite pesquisar, filtrar, ordenar e relacionar dados armazenados nas tabelas."
+    }
+  ]
+}

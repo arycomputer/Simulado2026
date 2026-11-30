@@ -1,0 +1,735 @@
+{
+  "prova": {
+    "id": "varginha-2025",
+    "numero": 2,
+    "titulo": "Prefeitura de Varginha/MG — 2025",
+    "cargo": "Técnico em Informática",
+    "edital": "Concurso Público 01/2025",
+    "banca": "Instituto Avança São Paulo",
+    "ano": 2025,
+    "totalQuestoes": 40,
+    "questoesAnuladas": 0
+  },
+  "questoes": [
+    {
+      "id": "varginha-2025-q01",
+      "provaId": "varginha-2025",
+      "numero": 1,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "Com base na leitura da crônica 'Saudade do televizinho', de Roberto Pompeu de Toledo, assinale a alternativa que sintetiza corretamente o foco narrativo e a temática central do texto:",
+      "alternativas": {
+        "A": "O autor narra em primeira pessoa suas experiências técnicas como instalador de antenas parabólicas.",
+        "B": "Trata-se de um manual de instruções voltado à conservação de aparelhos eletrônicos antigos.",
+        "C": "O texto defende a proibição imediata de aparelhos televisores nas residências brasileiras.",
+        "D": "O autor reflete em terceira pessoa sobre a transformação social e comportamental trazida pela popularização da televisão.",
+        "E": "É uma reportagem econômica sobre a queda nas vendas de eletrodomésticos na década de 1990."
+      },
+      "comentario": "Na crônica 'Saudade do televizinho', Roberto Pompeu de Toledo reflete em terceira pessoa sobre a transformação social e comportamental trazida pela popularização da televisão."
+    },
+    {
+      "id": "varginha-2025-q02",
+      "provaId": "varginha-2025",
+      "numero": 2,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "De acordo com as informações explícitas no 3º parágrafo do texto, o que ocorria nos lares paralelamente à diminuição do número de pessoas nas famílias?",
+      "alternativas": {
+        "A": "Enquanto se iam cortando os excessos em matéria de seres humanos, iam-se, inversamente, multiplicando os aparelhos de TV.",
+        "B": "Os moradores passaram a desligar todos os aparelhos eletrônicos para retomar conversas na sala de estar.",
+        "C": "As residências passaram a possuir apenas um aparelho compartilhado por toda a vizinhança.",
+        "D": "Houve aumento proporcional de bibliotecas particulares em substituição às salas de TV.",
+        "E": "Os aparelhos de televisão foram substituídos integralmente por rádios portáteis."
+      },
+      "comentario": "O texto afirma explicitamente no 3º parágrafo que, nos lares, 'se iam cortando os excessos, em matéria de seres humanos, iam-se, inversamente, multiplicando os aparelhos de TV'."
+    },
+    {
+      "id": "varginha-2025-q03",
+      "provaId": "varginha-2025",
+      "numero": 3,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "No contexto da crônica, as palavras/expressões 'exótico' e 'fazer graça' podem ser substituídas, sem prejuízo de sentido, respectivamente por:",
+      "alternativas": {
+        "A": "Comum e demonstrar tristeza.",
+        "B": "Tropical e cobrar ingresso.",
+        "C": "Incomum/estranho/excêntrico e fazer brincadeira/pilhéria.",
+        "D": "Elegante e pedir silêncio.",
+        "E": "Previsível e realizar uma prece."
+      },
+      "comentario": "No contexto, 'exótico' tem o sentido de incomum, estranho, excêntrico; 'fazer graça' significa fazer brincadeira, pilhéria."
+    },
+    {
+      "id": "varginha-2025-q04",
+      "provaId": "varginha-2025",
+      "numero": 4,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "No verso 'Uma lata existe para conter algo', a palavra 'lata' é empregada em qual sentido?",
+      "alternativas": {
+        "A": "Sentido figurado (conotativo), simbolizando exclusivamente a solidão humana.",
+        "B": "Sentido metafórico, designando um veículo antigo.",
+        "C": "Sentido irônico, referindo-se à falta de conteúdo intelectual.",
+        "D": "Sentido literal, próprio, denotativo, referindo-se ao objeto físico concreto.",
+        "E": "Sentido metonímico, representando a indústria metalúrgica como um todo."
+      },
+      "comentario": "No verso 'Uma lata existe para conter algo', a palavra 'lata' refere-se ao objeto físico concreto em seu sentido literal, próprio, denotativo."
+    },
+    {
+      "id": "varginha-2025-q05",
+      "provaId": "varginha-2025",
+      "numero": 5,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "Assinale a alternativa correta acerca da pontuação empregada no trecho que contém o termo 'coragem' e o advérbio 'jamais':",
+      "alternativas": {
+        "A": "O travessão é gramaticalmente incorreto em qualquer retomada explicativa no período.",
+        "B": "O travessão substitui adequadamente o ponto final para introduzir a retomada explicativa de 'coragem', e o advérbio 'jamais' encontra-se corretamente isolado entre vírgulas por deslocamento.",
+        "C": "As vírgulas em volta do advérbio 'jamais' configuram erro de separação entre sujeito e verbo.",
+        "D": "O ponto e vírgula deveria substituir obrigatoriamente as vírgulas que isolam o advérbio.",
+        "E": "O travessão indica exclusivamente mudança de interlocutor em discurso direto."
+      },
+      "comentario": "O travessão substitui adequadamente o ponto final para introduzir a retomada explicativa de 'coragem', e o advérbio 'jamais' encontra-se corretamente isolado entre vírgulas por deslocamento."
+    },
+    {
+      "id": "varginha-2025-q06",
+      "provaId": "varginha-2025",
+      "numero": 6,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "Assinale a alternativa que preenche correta e respectivamente as lacunas: 'Estudamos diariamente _______ todos sejam aprovados, _______ o edital é bastante exigente.'",
+      "alternativas": {
+        "A": "a fim de que / porque",
+        "B": "afim de que / por que",
+        "C": "a fim de que / por quê",
+        "D": "afim de que / porquê",
+        "E": "a fim que / porque"
+      },
+      "comentario": "'a fim de que' (separado, locução conjuntiva final = para que) e 'porque' (junto e sem acento, conjunção explicativa/causal = pois)."
+    },
+    {
+      "id": "varginha-2025-q07",
+      "provaId": "varginha-2025",
+      "numero": 7,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "Em relação à análise morfossintática dos termos 'azul' (4) e 'verde' (5) atribuídos ao substantivo 'o azul' (3), é correto afirmar que eles atuam como:",
+      "alternativas": {
+        "A": "Adjuntos adverbiais de lugar com natureza verbal.",
+        "B": "Objetos diretos preposicionados com valor substantivo.",
+        "C": "Complementos nominais ligados a um advérbio.",
+        "D": "Sujeitos simples de orações subordinadas substantivas.",
+        "E": "Predicativos do sujeito com natureza adjetiva, atribuindo características ao substantivo 'o azul' (3)."
+      },
+      "comentario": "'azul' (4) e 'verde' (5) atuam como predicativos do sujeito com natureza adjetiva, atribuindo características ao substantivo 'o azul' (3)."
+    },
+    {
+      "id": "varginha-2025-q08",
+      "provaId": "varginha-2025",
+      "numero": 8,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "Assinale a alternativa que preenche correta e respectivamente as lacunas quanto ao emprego da crase:\n'Saiu _______ pressas, bateu _______ porta sem pedir licença _______ alguém, seguiu _______ todo vapor e desapareceu _______ hora.'",
+      "alternativas": {
+        "A": "as / a / à / à / aquela",
+        "B": "às / à / a / a / àquela",
+        "C": "às / a / à / a / aquela",
+        "D": "as / à / a / à / àquela",
+        "E": "às / à / à / a / aquela"
+      },
+      "comentario": "'às pressas' (locução adverbial feminina com crase); 'à porta' (crase antes de substantivo feminino); 'a alguém' (sem crase antes de pronome indefinido); 'a todo vapor' (sem crase antes de masculino); 'àquela hora' (crase na contração a + aquela)."
+    },
+    {
+      "id": "varginha-2025-q09",
+      "provaId": "varginha-2025",
+      "numero": 9,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "Na frase 'Pé descalço ferido pode ser pé perdido', qual é o papel sintático-semântico do adjetivo 'ferido'?",
+      "alternativas": {
+        "A": "Funciona como advérbio de tempo modificando o verbo 'pode'.",
+        "B": "Atua como substantivo abstrato núcleo do predicado.",
+        "C": "Modifica diretamente a expressão 'pé descalço', indicando a condição que leva à perda.",
+        "D": "É conjunção subordinativa condicional equivalente a 'caso'.",
+        "E": "Refere-se exclusivamente ao termo 'perdido' na forma de aposto."
+      },
+      "comentario": "Na frase 'Pé descalço ferido pode ser pé perdido', o adjetivo 'ferido' modifica diretamente a expressão 'pé descalço', indicando a condição que leva à perda."
+    },
+    {
+      "id": "varginha-2025-q10",
+      "provaId": "varginha-2025",
+      "numero": 10,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 5,
+      "enunciado": "Analise as frases quanto às regras de colocação pronominal:\n1º: Ela jamais me perdoaria.\n2º: Nunca entreguei-lhe os documentos.\n3º: O livro que emprestei-te sumiu.\n4º: Os convidados da festa presentearam-me.\n5º: Se ligue na explicação!\nQuantos enunciados estão gramaticalmente CORRETOS?",
+      "alternativas": {
+        "A": "Nenhum.",
+        "B": "Apenas 1.",
+        "C": "Apenas 3.",
+        "D": "Apenas 4.",
+        "E": "Apenas 2."
+      },
+      "comentario": "Apenas 2 estão corretos: 1º ('Ela jamais me perdoaria' -> próclise atraída pelo advérbio 'jamais') e 4º ('Os convidados da festa presentearam-me' -> ênclise válida sem fator de atração). Nos demais, faltou próclise após 'Nunca', 'que' e no início de frase não se usa pronome átono ('Se ligue')."
+    },
+    {
+      "id": "varginha-2025-q11",
+      "provaId": "varginha-2025",
+      "numero": 11,
+      "disciplina": "Matemática",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Quatro rodeios (Americana, Jaguariúna, Barretos e The American) registraram públicos de 120k, 150k, 180k e 210k visitantes (não necessariamente nessa ordem). Sabe-se que:\n• Barretos não foi o último colocado em público, mas teve algum evento com menos público que ele;\n• The American teve mais visitantes que Barretos;\n• Jaguariúna teve 30k visitantes a mais que Americana.\nQual é a ordem crescente correta de público?",
+      "alternativas": {
+        "A": "Jaguariúna, Americana, Barretos, The American.",
+        "B": "Americana (120k), Jaguariúna (150k), Barretos (180k), The American (210k).",
+        "C": "Americana, Barretos, Jaguariúna, The American.",
+        "D": "Barretos, Americana, Jaguariúna, The American.",
+        "E": "The American, Barretos, Jaguariúna, Americana."
+      },
+      "comentario": "Total de visitantes: 120k, 150k, 180k, 210k. Barretos não foi o último (210k) e teve alguém antes dele (não foi 120k), então Barretos = 180k. The American > Barretos -> The American = 210k. Jaguariúna = Americana + 30k -> Americana = 120k e Jaguariúna = 150k. Ordem crescente: Americana (120k), Jaguariúna (150k), Barretos (180k), The American (210k)."
+    },
+    {
+      "id": "varginha-2025-q12",
+      "provaId": "varginha-2025",
+      "numero": 12,
+      "disciplina": "Matemática",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Uma prefeitura deseja montar o maior número possível de kits idênticos, sem sobras, utilizando exatamente 840 cadernos e 1.080 canetas. Quantos kits serão montados?",
+      "alternativas": {
+        "A": "60 kits",
+        "B": "120 kits",
+        "C": "180 kits",
+        "D": "240 kits",
+        "E": "360 kits"
+      },
+      "comentario": "O maior número de kits sem sobras corresponde ao MDC(840, 1080). Fatorando: 840 = 2³ × 3 × 5 × 7; 1080 = 2³ × 3³ × 5. MDC = 2³ × 3 × 5 = 8 × 3 × 5 = 120 kits."
+    },
+    {
+      "id": "varginha-2025-q13",
+      "provaId": "varginha-2025",
+      "numero": 13,
+      "disciplina": "Matemática",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Um viajante dispõe de R$ 13.000,00 para trocar por moeda estrangeira. Considerando a cotação do dólar a R$ 5,00 e a da libra a R$ 6,50, qual é a razão entre a quantidade de dólares e a quantidade de libras que ele conseguiria comprar com todo esse valor?",
+      "alternativas": {
+        "A": "10:13",
+        "B": "5:6",
+        "C": "6:5",
+        "D": "12:10",
+        "E": "13:10"
+      },
+      "comentario": "Dólares = 13.000 / 5,00 = 2.600. Libras = 13.000 / 6,50 = 2.000. Razão = 2.600 / 2.000 = 26 / 20 = 13 / 10 (ou 13:10)."
+    },
+    {
+      "id": "varginha-2025-q14",
+      "provaId": "varginha-2025",
+      "numero": 14,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "De um reservatório contendo 2.000 litros de líquido, 25% foram descartados por contaminação. O restante aproveitável foi totalmente envasado em galões de 20 litros cada. Quantos galões foram preenchidos?",
+      "alternativas": {
+        "A": "50 galões",
+        "B": "60 galões",
+        "C": "70 galões",
+        "D": "75 galões",
+        "E": "100 galões"
+      },
+      "comentario": "Descarte de 25% -> restam 75% de 2.000 L = 1.500 litros. Dividindo em galões de 20 L: 1.500 / 20 = 75 galões."
+    },
+    {
+      "id": "varginha-2025-q15",
+      "provaId": "varginha-2025",
+      "numero": 15,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Em uma gráfica, 10 funcionários trabalhando 7h/dia produzem 1.500 apostilas em 6 dias. Mantendo a mesma jornada de 7h/dia, quantos funcionários serão necessários para produzir 1.800 apostilas em apenas 4 dias?",
+      "alternativas": {
+        "A": "14 funcionários",
+        "B": "16 funcionários",
+        "C": "18 funcionários",
+        "D": "20 funcionários",
+        "E": "24 funcionários"
+      },
+      "comentario": "Regra de três composta (7h/dia mantém-se constante): (10 / x) = (1500 / 1800) × (4 / 6) -> 10 / x = (5/6) × (2/3) = 10/18 -> x = 18 funcionários."
+    },
+    {
+      "id": "varginha-2025-q16",
+      "provaId": "varginha-2025",
+      "numero": 16,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Qual é a média aritmética simples entre as taxas percentuais de 15% e 22,5%?",
+      "alternativas": {
+        "A": "17,50%",
+        "B": "18,25%",
+        "C": "18,75%",
+        "D": "19,00%",
+        "E": "19,50%"
+      },
+      "comentario": "Média aritmética simples entre 15% e 22,5%: (15 + 22,5) / 2 = 37,5 / 2 = 18,75%."
+    },
+    {
+      "id": "varginha-2025-q17",
+      "provaId": "varginha-2025",
+      "numero": 17,
+      "disciplina": "Matemática",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Um capital de R$ 1.000.000,00 foi aplicado à taxa de 8% ao ano durante 1 ano. Qual é o montante final acumulado ao término desse período?",
+      "alternativas": {
+        "A": "R$ 1.080.000,00",
+        "B": "R$ 1.008.000,00",
+        "C": "R$ 1.180.000,00",
+        "D": "R$ 1.800.000,00",
+        "E": "R$ 1.040.000,00"
+      },
+      "comentario": "Montante M = C · (1 + i · t) = 1.000.000 × (1 + 0,08 × 1) = R$ 1.080.000,00."
+    },
+    {
+      "id": "varginha-2025-q18",
+      "provaId": "varginha-2025",
+      "numero": 18,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Para um consumo mensal de 15 GB de dados móveis, uma operadora oferece 4 planos:\n• Básico: R$ 50,00 (franquia de 2 GB + R$ 0,80 por MB excedente)\n• Essencial: R$ 89,99 (franquia de 10 GB + R$ 0,40 por MB excedente)\n• Platinum: R$ 101,00 (franquia de 20 GB, sem excedente)\n• Premium: R$ 129,90 (franquia de 30 GB, sem excedente)\nConsiderando 1 GB = 1.024 MB, qual é o plano mais econômico para esse usuário?",
+      "alternativas": {
+        "A": "Básico",
+        "B": "Essencial",
+        "C": "Platinum",
+        "D": "Premium",
+        "E": "Básico e Essencial empatados"
+      },
+      "comentario": "Consumo = 15 GB. Básico: 50 + (13×1024×0,80) > R$ 10.000. Essencial: 89,99 + (5×1024×0,40) > R$ 2.000. Platinum (franquia 20 GB, sem excedente): R$ 101,00. Premium (franquia 30 GB): R$ 129,90. Mais econômico: Platinum."
+    },
+    {
+      "id": "varginha-2025-q19",
+      "provaId": "varginha-2025",
+      "numero": 19,
+      "disciplina": "Matemática",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Em uma progressão geométrica (PG) de depósitos diários, o primeiro depósito é de R$ 4,00 e a cada dia o valor dobra (razão q = 2). Qual será o valor do 7º depósito?",
+      "alternativas": {
+        "A": "R$ 128,00",
+        "B": "R$ 256,00",
+        "C": "R$ 512,00",
+        "D": "R$ 64,00",
+        "E": "R$ 28,00"
+      },
+      "comentario": "PG com a₁ = 4, razão q = 2 e n = 7: a₇ = 4 × 2^(7-1) = 4 × 2⁶ = 4 × 64 = R$ 256,00."
+    },
+    {
+      "id": "varginha-2025-q20",
+      "provaId": "varginha-2025",
+      "numero": 20,
+      "disciplina": "Matemática",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Uma escada de 13 metros de comprimento está apoiada em uma parede vertical, alcançando uma altura de 5 metros em relação ao solo plano. A que distância da parede encontra-se a base da escada?",
+      "alternativas": {
+        "A": "8 metros",
+        "B": "9 metros",
+        "C": "10 metros",
+        "D": "11 metros",
+        "E": "12 metros"
+      },
+      "comentario": "Triângulo retângulo com hipotenusa C = 13 m e cateto vertical B = 5 m: 13² = 5² + A² -> 169 = 25 + A² -> A² = 144 -> A = 12 metros."
+    },
+    {
+      "id": "varginha-2025-q21",
+      "provaId": "varginha-2025",
+      "numero": 21,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Analise as afirmações sobre a Unidade Central de Processamento (UCP/CPU):\nI. É o núcleo de processamento do computador.\nII. Contém a Unidade de Controle, responsável por gerenciar o fluxo de instruções.\nIII. Executa o processamento dos dados gerando as respectivas saídas.\nAssinale a alternativa correta:",
+      "alternativas": {
+        "A": "Apenas I está correta.",
+        "B": "Apenas I e II estão corretas.",
+        "C": "Apenas II e III estão corretas.",
+        "D": "Todas (I, II e III) estão corretas.",
+        "E": "Nenhuma está correta."
+      },
+      "comentario": "Todas estão corretas: a UCP (CPU) é o núcleo de processamento do computador, contendo a Unidade de Controle que gerencia o fluxo de instruções e executa o processamento gerando saídas."
+    },
+    {
+      "id": "varginha-2025-q22",
+      "provaId": "varginha-2025",
+      "numero": 22,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 6,
+      "enunciado": "Qual mecanismo de rede traduz endereços IP privados internos de uma rede local em um ou poucos endereços IP públicos roteáveis na Internet?",
+      "alternativas": {
+        "A": "DNS",
+        "B": "ARP",
+        "C": "ICMP",
+        "D": "SNMP",
+        "E": "NAT (Network Address Translation)"
+      },
+      "comentario": "NAT (Network Address Translation) traduz endereços IP privados internos da rede local em um ou poucos endereços IP públicos roteáveis na internet."
+    },
+    {
+      "id": "varginha-2025-q23",
+      "provaId": "varginha-2025",
+      "numero": 23,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Na linguagem PHP, o recurso definido por meio de `define()` ou da palavra-chave `const` que armazena um identificador de valor simples que não pode ser modificado durante a execução do script é chamado de:",
+      "alternativas": {
+        "A": "Variável superglobal.",
+        "B": "Constante.",
+        "C": "Array associativo.",
+        "D": "Sessão HTTP.",
+        "E": "Closure anônima."
+      },
+      "comentario": "Em PHP (definidas com define() ou const), uma constante armazena um identificador de valor simples que não pode ser modificado durante a execução do script."
+    },
+    {
+      "id": "varginha-2025-q24",
+      "provaId": "varginha-2025",
+      "numero": 24,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Analise as asserções sobre Stored Procedures em bancos de dados relacionais:\nI. Stored Procedures permitem a modularização de código SQL armazenado diretamente no servidor.\nPORQUE\nII. Elas garantem acesso consistente aos dados por diferentes aplicações.\nA respeito dessas duas asserções, assinale a alternativa correta:",
+      "alternativas": {
+        "A": "As asserções I e II são proposições falsas.",
+        "B": "A asserção I é verdadeira e a II é falsa.",
+        "C": "A asserção I é falsa e a II é verdadeira.",
+        "D": "As asserções I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "E": "As asserções I e II são verdadeiras, mas a II não é uma justificativa (causa) da I."
+      },
+      "comentario": "Ambas são verdadeiras: Stored Procedures permitem modularização de código SQL no servidor e garantem acesso consistente aos dados, mas a consistência de acesso não é a causa da modularização."
+    },
+    {
+      "id": "varginha-2025-q25",
+      "provaId": "varginha-2025",
+      "numero": 25,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Assinale a alternativa que apresenta exclusivamente componentes internos da CPU (Unidade Central de Processamento):",
+      "alternativas": {
+        "A": "Registradores e Unidade de Controle.",
+        "B": "Kernel e Sistema de Arquivos.",
+        "C": "Registradores e Sistema de Arquivos.",
+        "D": "Unidade de Controle e Kernel.",
+        "E": "Driver de vídeo e Memória Virtual."
+      },
+      "comentario": "Registradores e Unidade de Controle (além da ULA) são componentes internos da CPU. Kernel e Sistema de Arquivos pertencem ao Sistema Operacional."
+    },
+    {
+      "id": "varginha-2025-q26",
+      "provaId": "varginha-2025",
+      "numero": 26,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Segundo William Stallings (Arquitetura e Organização de Computadores), como as linhas de barramento dividem-se genericamente quanto à forma de utilização?",
+      "alternativas": {
+        "A": "Síncronas e assíncronas apenas.",
+        "B": "Dedicadas (linhas separadas para dados e endereços) e multiplexadas (linhas compartilhadas).",
+        "C": "Voláteis e não voláteis.",
+        "D": "Simétricas e assimétricas.",
+        "E": "Externas e ópticas."
+      },
+      "comentario": "Segundo Stallings (Arquitetura e Organização de Computadores), as linhas de barramento dividem-se genericamente em dedicadas (linhas separadas para dados e endereços) e multiplexadas (linhas compartilhadas)."
+    },
+    {
+      "id": "varginha-2025-q27",
+      "provaId": "varginha-2025",
+      "numero": 27,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Assinale a alternativa que apresenta uma declaração sintaticamente VÁLIDA de propriedade de classe em PHP:",
+      "alternativas": {
+        "A": "public $var1 = myConstant;",
+        "B": "public $var2 = 1 + rand();",
+        "C": "private $var3 = self::metodoDinamico();",
+        "D": "protected $var4 = new DateTime();",
+        "E": "$var5 = 'texto';"
+      },
+      "comentario": "Em PHP, propriedades de classe exigem modificador de visibilidade (public, protected, private) ou 'var' (em versões antigas) e podem ser inicializadas com valores constantes ('public $var1 = myConstant;'). Na letra E falta modificador; nas letras B, C e D há chamadas inválidas na declaração."
+    },
+    {
+      "id": "varginha-2025-q28",
+      "provaId": "varginha-2025",
+      "numero": 28,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Considere uma sub-rede IPv4 especificada com prefixo CIDR `/20`. Qual é o número total de endereços IP abrangidos por esse bloco?",
+      "alternativas": {
+        "A": "4.096 endereços",
+        "B": "2.048 endereços",
+        "C": "1.024 endereços",
+        "D": "512 endereços",
+        "E": "256 endereços"
+      },
+      "comentario": "Um prefixo IPv4 /20 deixa 32 - 20 = 12 bits para hosts. O total de endereços abrangidos é 2¹² = 4.096 endereços."
+    },
+    {
+      "id": "varginha-2025-q29",
+      "provaId": "varginha-2025",
+      "numero": 29,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Associe os conceitos de redes (I, II, III) às definições (a, b, c):\nI. Protocolo\nII. Camada de Rede\nIII. Camada de Enlace\n(a) Define regras de comunicação entre camadas 'n' equivalentes.\n(b) Cuida do roteamento/encaminhamento de pacotes origem-destino.\n(c) Transmite quadros/bits usando o meio físico.\nAssinale a associação correta:",
+      "alternativas": {
+        "A": "I-b, II-a, III-c",
+        "B": "I-a, II-b, III-c",
+        "C": "I-c, II-b, III-a",
+        "D": "I-a, II-c, III-b",
+        "E": "I-b, II-c, III-a"
+      },
+      "comentario": "I-a: Protocolo define regras de comunicação entre camadas 'n' equivalentes; II-b: Camada de rede cuida do roteamento/encaminhamento de pacotes origem-destino; III-c: Camada de enlace transmite quadros/bits usando o meio físico."
+    },
+    {
+      "id": "varginha-2025-q30",
+      "provaId": "varginha-2025",
+      "numero": 30,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Qual comando de diagnóstico de rede envia pacotes ICMP Echo Request para testar a conectividade e o tempo de resposta entre dois hosts?",
+      "alternativas": {
+        "A": "ping",
+        "B": "netstat",
+        "C": "route",
+        "D": "arp",
+        "E": "nslookup"
+      },
+      "comentario": "O comando 'ping' envia pacotes ICMP Echo Request para testar a conectividade e o tempo de resposta entre dois hosts na rede."
+    },
+    {
+      "id": "varginha-2025-q31",
+      "provaId": "varginha-2025",
+      "numero": 31,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Sobre a arquitetura de Von Neumann:\nI. Utiliza memórias fisicamente separadas e barramentos independentes para instruções e dados.\nII. Caracteriza-se pelo armazenamento conjunto de dados e instruções na mesma memória, acessados por um barramento único compartilhado.\nIII. Dispensa o uso de registradores e unidade de controle.\nAssinale a alternativa correta:",
+      "alternativas": {
+        "A": "Apenas I está correta.",
+        "B": "Apenas I e II estão corretas.",
+        "C": "Apenas III está correta.",
+        "D": "Apenas II está correta.",
+        "E": "Todas estão corretas."
+      },
+      "comentario": "A arquitetura de Von Neumann caracteriza-se pelo armazenamento conjunto de dados e instruções na mesma memória, acessados por um barramento único compartilhado (item II)."
+    },
+    {
+      "id": "varginha-2025-q32",
+      "provaId": "varginha-2025",
+      "numero": 32,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Qual tecnologia de segurança e conectividade cria um túnel criptografado seguro sobre uma rede pública (como a Internet) para interligar dispositivos ou redes remotas?",
+      "alternativas": {
+        "A": "NAT",
+        "B": "DHCP",
+        "C": "HUB",
+        "D": "VPN (Virtual Private Network)",
+        "E": "ARP"
+      },
+      "comentario": "VPN (Virtual Private Network) cria um túnel criptografado seguro sobre uma rede pública (internet) para interligar dispositivos ou redes remotas."
+    },
+    {
+      "id": "varginha-2025-q33",
+      "provaId": "varginha-2025",
+      "numero": 33,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 7,
+      "enunciado": "Na organização interna de computadores, qual elemento corresponde ao circuito oscilador (gerador de pulsos) que sincroniza as operações internas do processador e define sua frequência em Hz?",
+      "alternativas": {
+        "A": "Memória Cache L1",
+        "B": "Unidade Lógica e Aritmética (ULA)",
+        "C": "Barramento PCIe",
+        "D": "Controlador DMA",
+        "E": "Clock"
+      },
+      "comentario": "O Clock é o circuito oscilador (gerador de pulsos) que sincroniza as operações internas do processador e define sua frequência (em Hz)."
+    },
+    {
+      "id": "varginha-2025-q34",
+      "provaId": "varginha-2025",
+      "numero": 34,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 8,
+      "enunciado": "Qual técnica de detecção de erros aplica polinômios/códigos cíclicos aos blocos de dados para identificar falhas de transmissão ou armazenamento?",
+      "alternativas": {
+        "A": "RSA",
+        "B": "CRC (Cyclic Redundancy Check)",
+        "C": "AES",
+        "D": "DNS",
+        "E": "DHCP"
+      },
+      "comentario": "CRC (Cyclic Redundancy Check — Verificação Cíclica de Redundância) aplica polinômios/códigos cíclicos aos blocos de dados para detectar erros de transmissão ou armazenamento."
+    },
+    {
+      "id": "varginha-2025-q35",
+      "provaId": "varginha-2025",
+      "numero": 35,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 8,
+      "enunciado": "Considere os seguintes eventos SQL analisados para disparo de Triggers (gatilhos):\nI. INSERT e UPDATE\nII. DELETE\nIII. SELECT\nQuais itens correspondem a eventos válidos para disparo automático de Triggers em tabelas relacionais?",
+      "alternativas": {
+        "A": "Apenas I.",
+        "B": "Apenas III.",
+        "C": "I, II e III.",
+        "D": "Apenas II e III.",
+        "E": "Apenas I e II (item III inválido)."
+      },
+      "comentario": "Triggers (gatilhos) são disparadas automaticamente em eventos de modificação de dados (INSERT, UPDATE, DELETE), e não em comandos de consulta SELECT (item III inválido)."
+    },
+    {
+      "id": "varginha-2025-q36",
+      "provaId": "varginha-2025",
+      "numero": 36,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 8,
+      "enunciado": "Na arquitetura de sistemas operacionais, como é denominado o modelo em que todos os serviços principais do sistema executam em um único espaço de endereçamento em modo núcleo (supervisor)?",
+      "alternativas": {
+        "A": "Microkernel",
+        "B": "Núcleo monolítico (monolithic kernel)",
+        "C": "Exokernel",
+        "D": "Máquina virtual de usuário",
+        "E": "Sistema em camadas isoladas em user-space"
+      },
+      "comentario": "Na arquitetura de núcleo monolítico (monolithic kernel), todos os serviços principais do sistema operacional executam em um único espaço de endereçamento em modo núcleo (supervisor)."
+    },
+    {
+      "id": "varginha-2025-q37",
+      "provaId": "varginha-2025",
+      "numero": 37,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 8,
+      "enunciado": "Qual modelo de arquitetura de rede centraliza dados, arquivos e serviços em máquinas dedicadas acessadas pelas estações de trabalho dos usuários?",
+      "alternativas": {
+        "A": "Cliente-Servidor",
+        "B": "Ponto a Ponto (Peer-to-Peer puro)",
+        "C": "Barramento passivo sem nó central",
+        "D": "Rede ad-hoc efêmera",
+        "E": "Token Ring desconectado"
+      },
+      "comentario": "O modelo Cliente-Servidor centraliza dados, arquivos e serviços em servidores dedicados acessados pelas estações clientes na rede."
+    },
+    {
+      "id": "varginha-2025-q38",
+      "provaId": "varginha-2025",
+      "numero": 38,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 8,
+      "enunciado": "Assinale a alternativa que apresenta um nome de camada INEXISTENTE no modelo de referência OSI de 7 camadas:",
+      "alternativas": {
+        "A": "Camada Física",
+        "B": "Camada de Enlace",
+        "C": "Camada de Sessão",
+        "D": "Camada de Apresentação",
+        "E": "Camada de Inserção"
+      },
+      "comentario": "As 7 camadas do modelo OSI são: Física, Enlace, Rede, Transporte, Sessão, Apresentação e Aplicação. 'Camada de inserção' não existe."
+    },
+    {
+      "id": "varginha-2025-q39",
+      "provaId": "varginha-2025",
+      "numero": 39,
+      "disciplina": "Legislação Municipal",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 8,
+      "enunciado": "Conforme o Estatuto dos Servidores de Varginha (Lei nº 2.673/1995, art. 5º), julgue os itens sobre os requisitos básicos para investidura em cargo público como Verdadeiro (V) ou Falso (F):\n( ) Nacionalidade brasileira.\n( ) Aptidão física e mental.\n( ) Idade mínima de 21 anos.\n( ) Nível de escolaridade exigido para o exercício do cargo.\nAssinale a sequência correta:",
+      "alternativas": {
+        "A": "V, F, V, V",
+        "B": "F, V, F, V",
+        "C": "V, V, V, F",
+        "D": "F, F, V, V",
+        "E": "V, V, F, V"
+      },
+      "comentario": "Conforme o Estatuto dos Servidores de Varginha (Lei nº 2.673/1995, art. 5º), os requisitos incluem nacionalidade brasileira (V), aptidão física e mental (V), idade mínima de 18 anos — e não 21 (F) — e nível de escolaridade exigido (V). Sequência: V, V, F, V."
+    },
+    {
+      "id": "varginha-2025-q40",
+      "provaId": "varginha-2025",
+      "numero": 40,
+      "disciplina": "Legislação Municipal",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 8,
+      "enunciado": "Em consonância com a Constituição Federal e a Lei Municipal nº 2.673/1995 (Estatuto dos Servidores de Varginha), qual é o prazo máximo de validade do concurso público?",
+      "alternativas": {
+        "A": "De até 1 (um) ano, improrrogável.",
+        "B": "De até 2 (dois) anos, prorrogável uma vez por igual período.",
+        "C": "De até 3 (três) anos, prorrogável indefinidamente.",
+        "D": "De até 4 (quatro) anos, sem possibilidade de prorrogação.",
+        "E": "De até 5 (cinco) anos, prorrogável uma única vez."
+      },
+      "comentario": "Em consonância com a Constituição Federal e a Lei nº 2.673/1995, o prazo de validade do concurso público é de até 2 (dois) anos, prorrogável uma vez por igual período."
+    }
+  ]
+}

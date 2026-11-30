@@ -1,0 +1,735 @@
+{
+  "prova": {
+    "id": "potim-2025",
+    "numero": 3,
+    "titulo": "Prefeitura de Potim/SP — 2025",
+    "cargo": "Técnico em Informática",
+    "edital": "Concurso Público 01/2025",
+    "banca": "Instituto Avança São Paulo",
+    "ano": 2025,
+    "totalQuestoes": 40,
+    "questoesAnuladas": 0
+  },
+  "questoes": [
+    {
+      "id": "potim-2025-q01",
+      "provaId": "potim-2025",
+      "numero": 1,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "Na crônica 'Flor-de-maio', de Rubem Braga, a expressão 'vontade real, imperiosa' significa:",
+      "alternativas": {
+        "A": "Um capricho passageiro e facilmente esquecido.",
+        "B": "Uma obrigação imposta por ordem judicial.",
+        "C": "Uma vontade urgente, dominante, irresistível.",
+        "D": "Uma dúvida hesitante sobre o que fazer no futuro.",
+        "E": "Um desejo modesto e desprovido de intensidade."
+      },
+      "comentario": "Na crônica 'Flor-de-maio', de Rubem Braga, 'vontade real, imperiosa' significa uma vontade urgente, dominante, irresistível."
+    },
+    {
+      "id": "potim-2025-q02",
+      "provaId": "potim-2025",
+      "numero": 2,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "Qual é a postura do narrador diante do desejo de visitar o Jardim Botânico na crônica 'Flor-de-maio'?",
+      "alternativas": {
+        "A": "Ele abandona imediatamente o trabalho e corre até o parque antes do anoitecer.",
+        "B": "Ele afirma ter ido ao Jardim Botânico na manhã anterior com seus amigos.",
+        "C": "Ele recusa a ideia por não gostar de plantas ou espaços ao ar livre.",
+        "D": "Ele sente o impulso inicial de ir ao Jardim Botânico, adia por conta do trabalho e do anoitecer prometendo ir na manhã seguinte, mas confessa não acreditar que realmente irá.",
+        "E": "Ele garante com absoluta convicção que iniciará visitas diárias ao local na semana seguinte."
+      },
+      "comentario": "O narrador sente o impulso inicial de ir ao Jardim Botânico, adia por conta do trabalho e do anoitecer prometendo ir na manhã seguinte, mas confessa não acreditar que realmente irá."
+    },
+    {
+      "id": "potim-2025-q03",
+      "provaId": "potim-2025",
+      "numero": 3,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "No trecho que apresenta o segmento '— um impulso de fazer uma coisa boa e simples', qual é a função do travessão e por qual sinal de pontuação ele poderia ser substituído sem prejuízo gramatical?",
+      "alternativas": {
+        "A": "Introduz um aposto explicativo, podendo ser substituído por dois-pontos.",
+        "B": "Indica mudança de locutor, devendo ser substituído por ponto de exclamação.",
+        "C": "Separa uma oração coordenada assindética, podendo ser substituído por ponto de interrogação.",
+        "D": "Marca uma citação textual literal, devendo ser substituído por reticências.",
+        "E": "Isola um vocativo, podendo ser substituído por ponto final apenas."
+      },
+      "comentario": "O travessão introduz um aposto explicativo ('um impulso de fazer uma coisa boa e simples'), podendo ser substituído por dois-pontos."
+    },
+    {
+      "id": "potim-2025-q04",
+      "provaId": "potim-2025",
+      "numero": 4,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "No trecho 'elas soluçam no vento, e choram gotas e flores no chão', referente às plantas, observa-se o emprego de qual figura de linguagem?",
+      "alternativas": {
+        "A": "Hipérbato",
+        "B": "Catacrese",
+        "C": "Personificação / prosopopeia",
+        "D": "Anacoluto",
+        "E": "Pleonasmo"
+      },
+      "comentario": "Há personificação/prosopopeia (sentido figurado) em 'elas soluçam no vento, e choram gotas e flores no chão', atribuindo ações humanas às plantas."
+    },
+    {
+      "id": "potim-2025-q05",
+      "provaId": "potim-2025",
+      "numero": 5,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "No contexto do texto, os adjetivos 'vazia' e 'escancaradas' caracterizam, respectivamente, quais substantivos?",
+      "alternativas": {
+        "A": "'rua' e 'portas'",
+        "B": "'noite' e 'janelas'",
+        "C": "'casa' e 'flores'",
+        "D": "'tarde' e 'grades'",
+        "E": "'cidade' e 'nuvens'"
+      },
+      "comentario": "'vazia' e 'escancaradas' são adjetivos que caracterizam, respectivamente, os substantivos 'rua' e 'portas'."
+    },
+    {
+      "id": "potim-2025-q06",
+      "provaId": "potim-2025",
+      "numero": 6,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "Assinale a alternativa em que a colocação pronominal está inteiramente de acordo com a norma-padrão da Língua Portuguesa:",
+      "alternativas": {
+        "A": "Não disse-lhe toda a verdade naquela reunião.",
+        "B": "Ele nunca aproximou-se do portão principal.",
+        "C": "Ninguém avisou-nos sobre a alteração do horário.",
+        "D": "O investimento aumentaria-se caso houvesse incentivo.",
+        "E": "Nada se compra sem planejamento prévio."
+      },
+      "comentario": "Em 'Nada se compra', o pronome indefinido 'Nada' atua como palavra atrativa, exigindo próclise. Nas demais (A, B, C, D), palavras negativas ('Não', 'nunca', 'Ninguém') e futuro do pretérito ('aumentaria') impedem a ênclise."
+    },
+    {
+      "id": "potim-2025-q07",
+      "provaId": "potim-2025",
+      "numero": 7,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "Assinale a alternativa em que o sinal indicativo de crase foi empregado CORRETAMENTE:",
+      "alternativas": {
+        "A": "Os técnicos começaram à alterar os cabos da rede.",
+        "B": "Os funcionários obedeceram à ordem estabelecida pela direção.",
+        "C": "As equipes passaram à pular as etapas do protocolo.",
+        "D": "O motorista visitou diversos lugares à procura de seu pai.",
+        "E": "O relatório foi encaminhado diretamente à seu pai."
+      },
+      "comentario": "Quem obedece, obedece A algo (verbo transitivo indireto) + artigo feminino 'a' antes de 'ordem' = 'obedeceram à ordem'. Nas demais: antes de verbos no infinitivo (alterar, pular) e palavras masculinas (lugares, seu pai) não há crase."
+    },
+    {
+      "id": "potim-2025-q08",
+      "provaId": "potim-2025",
+      "numero": 8,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "Quanto à concordância verbal com verbos indicando horas e datas, assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "Já passam das 14h00 no relógio da torre.",
+        "B": "São exatamente 15 horas no momento.",
+        "C": "Deu uma hora no relógio central da praça.",
+        "D": "Já passam de 01h00 da madrugada.",
+        "E": "Bateram duas horas quando saímos da sala."
+      },
+      "comentario": "INCORRETA: Com verbos indicando horas ('passar de'), a concordância faz-se com o numeral: 'Passa de 01h00' (singular), e não 'Passam'."
+    },
+    {
+      "id": "potim-2025-q09",
+      "provaId": "potim-2025",
+      "numero": 9,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "Assinale a alternativa em que a palavra apresenta grafia plenamente CORRETA segundo a ortografia oficial:",
+      "alternativas": {
+        "A": "ecedente",
+        "B": "exceto",
+        "C": "escelência",
+        "D": "ecessivo",
+        "E": "escepcional"
+      },
+      "comentario": "'exceto' está grafado corretamente. As demais formas corretas são: excedente, excelência, excessivo e excepcional."
+    },
+    {
+      "id": "potim-2025-q10",
+      "provaId": "potim-2025",
+      "numero": 10,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 9,
+      "enunciado": "Considere os termos destacados: 'com', 'contra', 'até', 'após' e 'minha' (em 'minha avó'). Assinale a alternativa que apresenta o único termo que NÃO é uma preposição:",
+      "alternativas": {
+        "A": "com",
+        "B": "contra",
+        "C": "até",
+        "D": "após",
+        "E": "minha"
+      },
+      "comentario": "'minha' é pronome possessivo (acompanha 'avó'). Os outros termos destacados ('com', 'contra', 'até', 'após') são preposições."
+    },
+    {
+      "id": "potim-2025-q11",
+      "provaId": "potim-2025",
+      "numero": 11,
+      "disciplina": "Matemática",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "A média aritmética de 41 números é igual a 12. Ao incluir-se um novo número nesse conjunto, a nova média dos 42 números passa a ser 16. Qual foi o número incluído?",
+      "alternativas": {
+        "A": "160",
+        "B": "180",
+        "C": "192",
+        "D": "204",
+        "E": "216"
+      },
+      "comentario": "Soma inicial de 41 números = 41 × 12 = 492. Nova soma com 42 números = 42 × 16 = 672. Número incluído = 672 - 492 = 180."
+    },
+    {
+      "id": "potim-2025-q12",
+      "provaId": "potim-2025",
+      "numero": 12,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Dois ciclistas partem juntos de um ponto P em uma pista circular. O primeiro completa uma volta a cada 3 minutos e o segundo completa uma volta a cada 7 minutos. Após quanto tempo eles voltarão a se encontrar simultaneamente no ponto P?",
+      "alternativas": {
+        "A": "10 minutos",
+        "B": "14 minutos",
+        "C": "21 minutos",
+        "D": "28 minutos",
+        "E": "42 minutos"
+      },
+      "comentario": "Eles voltarão a se encontrar no ponto P no Mínimo Múltiplo Comum (MMC) dos tempos de volta: MMC(3, 7) = 3 × 7 = 21 minutos."
+    },
+    {
+      "id": "potim-2025-q13",
+      "provaId": "potim-2025",
+      "numero": 13,
+      "disciplina": "Matemática",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Um produto cujo preço original era R$ 200,00 foi comprado com 15% de desconto. Posteriormente, o comprador revendeu esse item por um valor 40% menor do que o valor pago na compra. Por quanto o item foi revendido?",
+      "alternativas": {
+        "A": "R$ 102,00",
+        "B": "R$ 108,00",
+        "C": "R$ 110,00",
+        "D": "R$ 120,00",
+        "E": "R$ 90,00"
+      },
+      "comentario": "Compra com 15% de desconto: 200 × 0,85 = R$ 170,00. Revenda 40% menor (60% do valor pago): 170 × 0,60 = R$ 102,00."
+    },
+    {
+      "id": "potim-2025-q14",
+      "provaId": "potim-2025",
+      "numero": 14,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Um candidato resolve 2.500 questões por semana durante sua preparação. Considerando cada mês com exatamente 4 semanas, quantas questões ele resolverá ao final de 4 meses?",
+      "alternativas": {
+        "A": "20.000 questões",
+        "B": "30.000 questões",
+        "C": "40.000 questões",
+        "D": "50.000 questões",
+        "E": "60.000 questões"
+      },
+      "comentario": "4 meses × 4 semanas/mês = 16 semanas. Total de questões = 16 × 2.500 = 40.000 questões."
+    },
+    {
+      "id": "potim-2025-q15",
+      "provaId": "potim-2025",
+      "numero": 15,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Um técnico iniciou uma sequência de 3 tarefas idênticas (de mesma duração e sem intervalos entre elas) às 9h20min e concluiu a 2ª tarefa exatamente às 13h24min. A que horas ele concluirá a 3ª tarefa?",
+      "alternativas": {
+        "A": "14h26min",
+        "B": "15h04min",
+        "C": "15h26min",
+        "D": "15h46min",
+        "E": "16h02min"
+      },
+      "comentario": "Da 1ª à conclusão da 2ª tarefa (2 tarefas iguais): de 9h20min a 13h24min = 4h04min. Cada tarefa dura 2h02min. Término da 3ª tarefa: 13h24min + 2h02min = 15h26min."
+    },
+    {
+      "id": "potim-2025-q16",
+      "provaId": "potim-2025",
+      "numero": 16,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Um equipamento foi revendido pela metade do seu preço de compra. Qual é a razão entre o preço de venda e o preço de compra?",
+      "alternativas": {
+        "A": "2:1",
+        "B": "1:3",
+        "C": "1:2",
+        "D": "1:4",
+        "E": "3:2"
+      },
+      "comentario": "Se compra = 2 e venda = 1 (metade), a razão entre preço de venda e preço de compra é 1:2."
+    },
+    {
+      "id": "potim-2025-q17",
+      "provaId": "potim-2025",
+      "numero": 17,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "No plano cartesiano (em metros), um terreno possui vértices localizados nos pontos A(1, 1), B(5, 1), C(5, 5) e D(1, 5). Qual é a área total desse terreno?",
+      "alternativas": {
+        "A": "8 m²",
+        "B": "12 m²",
+        "C": "14 m²",
+        "D": "16 m²",
+        "E": "25 m²"
+      },
+      "comentario": "Os vértices A(1,1), B(5,1), C(5,5), D(1,5) formam um quadrado de lado L = 5 - 1 = 4 m. Área = 4² = 16 m²."
+    },
+    {
+      "id": "potim-2025-q18",
+      "provaId": "potim-2025",
+      "numero": 18,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Qual função do 1º grau f(x) passa exatamente pelos pontos (-1, -1) e (1, 3)?",
+      "alternativas": {
+        "A": "f(x) = x + 2",
+        "B": "f(x) = 3x - 1",
+        "C": "f(x) = 2x - 1",
+        "D": "f(x) = 2x + 1",
+        "E": "f(x) = -2x + 1"
+      },
+      "comentario": "Testando f(x) = 2x + 1: f(-1) = 2(-1) + 1 = -1 e f(1) = 2(1) + 1 = +3. Coincide exatamente com os pontos dados."
+    },
+    {
+      "id": "potim-2025-q19",
+      "provaId": "potim-2025",
+      "numero": 19,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Em uma Progressão Aritmética (PA) crescente, o 15º termo (a) é o maior número par menor que 200, e o 16º termo (b) é o menor número natural par maior que 200. Quais são, respectivamente, o 11º, o 12º e o 13º termos dessa PA?",
+      "alternativas": {
+        "A": "178, 182 e 186",
+        "B": "180, 184 e 188",
+        "C": "184, 188 e 192",
+        "D": "182, 186 e 190",
+        "E": "186, 190 e 194"
+      },
+      "comentario": "a (15º termo) = maior par de algarismos distintos < 200 = 198. b (16º termo) = menor natural par > 200 = 202. Razão r = 202 - 198 = 4 (PA crescente). Termos anteriores: a₁₄ = 194, a₁₃ = 190, a₁₂ = 186, a₁₁ = 182. Logo, 11º, 12º e 13º termos são 182, 186 e 190."
+    },
+    {
+      "id": "potim-2025-q20",
+      "provaId": "potim-2025",
+      "numero": 20,
+      "disciplina": "Matemática",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Uma TV mede 111 cm de largura por 57,48 cm de altura, e o vão de uma estante mede 120 cm de largura por 80 cm de altura. Analise as asserções:\nI. A TV cabe perfeitamente no vão da estante.\nII. A TV não cabe no vão porque sua altura ultrapassa 80 cm.\nAssinale a alternativa correta:",
+      "alternativas": {
+        "A": "Ambas as asserções I e II são verdadeiras.",
+        "B": "A asserção I é verdadeira e a II é falsa.",
+        "C": "A asserção I é falsa e a II é verdadeira.",
+        "D": "Ambas as asserções I e II são falsas.",
+        "E": "Não é possível comparar as dimensões com os dados fornecidos."
+      },
+      "comentario": "A TV mede 111 cm × 57,48 cm e a estante mede 120 cm × 80 cm. Como 111 < 120 e 57,48 < 80, a asserção I é verdadeira e a II é falsa."
+    },
+    {
+      "id": "potim-2025-q21",
+      "provaId": "potim-2025",
+      "numero": 21,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "No sistema operacional Linux (como o Ubuntu), qual comando é utilizado no terminal para verificar a conectividade IP com outro host da rede?",
+      "alternativas": {
+        "A": "ls",
+        "B": "mkdir",
+        "C": "chmod",
+        "D": "grep",
+        "E": "ping"
+      },
+      "comentario": "No Linux (como Ubuntu), o comando 'ping' verifica a conectividade IP com outro host da rede."
+    },
+    {
+      "id": "potim-2025-q22",
+      "provaId": "potim-2025",
+      "numero": 22,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 10,
+      "enunciado": "Qual protocolo/ferramenta fornece acesso remoto por linha de comando com criptografia ponta a ponta em servidores Linux?",
+      "alternativas": {
+        "A": "Telnet",
+        "B": "FTP",
+        "C": "HTTP",
+        "D": "SSH (Secure Shell)",
+        "E": "SNMP"
+      },
+      "comentario": "SSH (Secure Shell) fornece acesso remoto por linha de comando com criptografia ponta a ponta em servidores Linux."
+    },
+    {
+      "id": "potim-2025-q23",
+      "provaId": "potim-2025",
+      "numero": 23,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Como é denominada a rede corporativa privada que utiliza protocolos da Internet para acesso restrito exclusivamente a colaboradores internos autorizados?",
+      "alternativas": {
+        "A": "Internet Pública",
+        "B": "Extranet Aberta",
+        "C": "Darknet",
+        "D": "Intranet",
+        "E": "Ethernet Pública"
+      },
+      "comentario": "Intranet é uma rede corporativa privada que utiliza protocolos da internet para acesso restrito a colaboradores internos autorizados."
+    },
+    {
+      "id": "potim-2025-q24",
+      "provaId": "potim-2025",
+      "numero": 24,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual protocolo de rede atribui automaticamente endereços IP e parâmetros de rede (como máscara e gateway) aos dispositivos clientes?",
+      "alternativas": {
+        "A": "DHCP (Dynamic Host Configuration Protocol)",
+        "B": "SMTP (Simple Mail Transfer Protocol)",
+        "C": "POP3 (Post Office Protocol)",
+        "D": "IMAP (Internet Message Access Protocol)",
+        "E": "RDP (Remote Desktop Protocol)"
+      },
+      "comentario": "DHCP (Dynamic Host Configuration Protocol) atribui automaticamente endereços IP e parâmetros de rede aos clientes."
+    },
+    {
+      "id": "potim-2025-q25",
+      "provaId": "potim-2025",
+      "numero": 25,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual equipamento de rede atua na Camada de Rede (Camada 3 do modelo OSI), interligando redes distintas e encaminhando pacotes entre a rede local e a Internet?",
+      "alternativas": {
+        "A": "Repetidor",
+        "B": "Hub",
+        "C": "Patch Panel",
+        "D": "Modem analógico passivo",
+        "E": "Roteador"
+      },
+      "comentario": "O roteador atua na camada de rede interligando redes distintas e encaminhando pacotes entre a rede local e a internet."
+    },
+    {
+      "id": "potim-2025-q26",
+      "provaId": "potim-2025",
+      "numero": 26,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Em uma rede local (LAN), qual protocolo é responsável pela atribuição automática (dinâmica) de endereços IP às estações?",
+      "alternativas": {
+        "A": "DNS",
+        "B": "HTTP",
+        "C": "DHCP",
+        "D": "FTP",
+        "E": "Telnet"
+      },
+      "comentario": "O protocolo responsável pela atribuição automática (dinâmica) de endereços IP em uma LAN é o DHCP."
+    },
+    {
+      "id": "potim-2025-q27",
+      "provaId": "potim-2025",
+      "numero": 27,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual linguagem de programação voltada ao desenvolvimento web é executada predominantemente no lado do servidor (back-end)?",
+      "alternativas": {
+        "A": "CSS3",
+        "B": "PHP",
+        "C": "HTML5",
+        "D": "Markdown",
+        "E": "SVG"
+      },
+      "comentario": "PHP é uma linguagem de programação voltada ao desenvolvimento web executada predominantemente no lado do servidor (back-end)."
+    },
+    {
+      "id": "potim-2025-q28",
+      "provaId": "potim-2025",
+      "numero": 28,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Em bancos de dados relacionais, a sigla SQL significa em inglês:",
+      "alternativas": {
+        "A": "System Quality Language",
+        "B": "Sequential Query Logic",
+        "C": "Structured Query Language",
+        "D": "Standard Queue Library",
+        "E": "Simple Question Language"
+      },
+      "comentario": "SQL é a sigla em inglês para Structured Query Language (Linguagem de Consulta Estruturada)."
+    },
+    {
+      "id": "potim-2025-q29",
+      "provaId": "potim-2025",
+      "numero": 29,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Assinale a alternativa que identifica um dos mais populares Sistemas Gerenciadores de Banco de Dados Relacionais (SGBDR) de código aberto utilizados na web:",
+      "alternativas": {
+        "A": "Apache Tomcat",
+        "B": "Nginx",
+        "C": "Redis Queue",
+        "D": "MySQL",
+        "E": "FileZilla"
+      },
+      "comentario": "MySQL é um dos mais populares Sistemas Gerenciadores de Banco de Dados Relacionais (SGBDR) de código aberto utilizados na web."
+    },
+    {
+      "id": "potim-2025-q30",
+      "provaId": "potim-2025",
+      "numero": 30,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual linguagem moderna orientada a objetos foi criada pela Microsoft como pilar principal da plataforma .NET?",
+      "alternativas": {
+        "A": "Ruby",
+        "B": "Objective-C",
+        "C": "Kotlin",
+        "D": "C# (C-Sharp)",
+        "E": "Elixir"
+      },
+      "comentario": "C# (C-Sharp) é a linguagem moderna orientada a objetos criada pela Microsoft como pilar da plataforma .NET."
+    },
+    {
+      "id": "potim-2025-q31",
+      "provaId": "potim-2025",
+      "numero": 31,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual sistema/protocolo traduz nomes de domínio legíveis por humanos (como www.exemplo.com.br) em endereços IP numéricos?",
+      "alternativas": {
+        "A": "ARP",
+        "B": "DNS (Domain Name System)",
+        "C": "ICMP",
+        "D": "SMTP",
+        "E": "SSH"
+      },
+      "comentario": "DNS (Domain Name System) traduz nomes de domínio (ex.: www.exemplo.com.br) em endereços IP numéricos."
+    },
+    {
+      "id": "potim-2025-q32",
+      "provaId": "potim-2025",
+      "numero": 32,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual protocolo de correio eletrônico é responsável especificamente pelo ENVIO de e-mails do cliente para o servidor (e entre servidores), enquanto POP3 e IMAP são usados para recebimento/leitura?",
+      "alternativas": {
+        "A": "POP3",
+        "B": "IMAP",
+        "C": "SNMP",
+        "D": "TFTP",
+        "E": "SMTP"
+      },
+      "comentario": "SMTP é o protocolo responsável pelo envio de e-mails do cliente para o servidor (e entre servidores). POP3 e IMAP são usados para recebimento/leitura."
+    },
+    {
+      "id": "potim-2025-q33",
+      "provaId": "potim-2025",
+      "numero": 33,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual linguagem visual orientada a eventos foi criada pela Microsoft nos anos 1990 e posteriormente evoluiu para a versão integrada ao .NET?",
+      "alternativas": {
+        "A": "Smalltalk",
+        "B": "Haskell",
+        "C": "Erlang",
+        "D": "Ada",
+        "E": "Visual Basic"
+      },
+      "comentario": "Visual Basic é a linguagem visual orientada a eventos criada pela Microsoft nos anos 1990 que posteriormente evoluiu para Visual Basic .NET."
+    },
+    {
+      "id": "potim-2025-q34",
+      "provaId": "potim-2025",
+      "numero": 34,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual comando DML da linguagem SQL é utilizado para consultar e recuperar registros armazenados em tabelas?",
+      "alternativas": {
+        "A": "DROP",
+        "B": "ALTER",
+        "C": "SELECT",
+        "D": "CREATE",
+        "E": "GRANT"
+      },
+      "comentario": "O comando DML da linguagem SQL utilizado para consultar e recuperar registros de tabelas é o SELECT."
+    },
+    {
+      "id": "potim-2025-q35",
+      "provaId": "potim-2025",
+      "numero": 35,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 11,
+      "enunciado": "Qual é o Sistema Gerenciador de Banco de Dados (SGBD) relacional corporativo desenvolvido pela Microsoft?",
+      "alternativas": {
+        "A": "Oracle WebLogic",
+        "B": "IBM Db2",
+        "C": "PostgreSQL",
+        "D": "MongoDB",
+        "E": "Microsoft SQL Server (MS SQL Server)"
+      },
+      "comentario": "Microsoft SQL Server (MS SQL Server) é o SGBD relacional corporativo da Microsoft."
+    },
+    {
+      "id": "potim-2025-q36",
+      "provaId": "potim-2025",
+      "numero": 36,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 12,
+      "enunciado": "Qual equipamento é o padrão utilizado para interligar computadores e dispositivos em uma rede local (LAN) moderna?",
+      "alternativas": {
+        "A": "Switch (comutador)",
+        "B": "Repetidor coaxial",
+        "C": "Modem discado",
+        "D": "Transceiver AUI",
+        "E": "Terminador BNC"
+      },
+      "comentario": "O Switch (comutador) é o equipamento padrão utilizado para interligar computadores e dispositivos em uma rede local (LAN) moderna."
+    },
+    {
+      "id": "potim-2025-q37",
+      "provaId": "potim-2025",
+      "numero": 37,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 12,
+      "enunciado": "No sistema operacional Windows 11, qual é o caminho padrão na interface de Configurações para gerenciar e ativar a conexão sem fio?",
+      "alternativas": {
+        "A": "Configurações > Sistema > Energia e Bateria",
+        "B": "Configurações > Rede e Internet > Wi-Fi",
+        "C": "Configurações > Personalização > Barra de Tarefas",
+        "D": "Configurações > Contas > Opções de Entrada",
+        "E": "Configurações > Acessibilidade > Teclado"
+      },
+      "comentario": "No Windows 11, o gerenciamento e ativação da conexão sem fio são feitos em Configurações > Rede e Internet > Wi-Fi."
+    },
+    {
+      "id": "potim-2025-q38",
+      "provaId": "potim-2025",
+      "numero": 38,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 12,
+      "enunciado": "Qual protocolo de roteamento dinâmico é baseado em estado de enlace (link-state) e amplamente utilizado em redes corporativas?",
+      "alternativas": {
+        "A": "RIP v1",
+        "B": "ARP",
+        "C": "OSPF (Open Shortest Path First)",
+        "D": "RARP",
+        "E": "IGMP"
+      },
+      "comentario": "OSPF (Open Shortest Path First) é um protocolo de roteamento dinâmico baseado em estado de enlace amplamente usado em redes corporativas."
+    },
+    {
+      "id": "potim-2025-q39",
+      "provaId": "potim-2025",
+      "numero": 39,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 12,
+      "enunciado": "Qual equipamento ativo de Camada 2 segmenta o tráfego da rede local, encaminhando os quadros exclusivamente para a porta correspondente ao destinatário?",
+      "alternativas": {
+        "A": "Hub passivo",
+        "B": "Repetidor de sinal",
+        "C": "Switch",
+        "D": "Amplificador analógico",
+        "E": "Divisor coaxial"
+      },
+      "comentario": "O Switch é um equipamento ativo (camada 2) que segmenta o tráfego, enviando os quadros apenas para a porta do destinatário."
+    },
+    {
+      "id": "potim-2025-q40",
+      "provaId": "potim-2025",
+      "numero": 40,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 12,
+      "enunciado": "Qual é a medida básica essencial para proteger uma rede Wi-Fi contra acessos não autorizados?",
+      "alternativas": {
+        "A": "Definir uma senha forte associada à criptografia adequada (como WPA2 ou WPA3).",
+        "B": "Manter a rede aberta sem senha e alterar apenas o papel de parede do roteador.",
+        "C": "Desativar o protocolo TCP/IP em todos os computadores da rede.",
+        "D": "Utilizar exclusivamente criptografia WEP com senha padrão de fábrica.",
+        "E": "Substituir o roteador sem fio por um cabo serial RS-232."
+      },
+      "comentario": "Definir uma senha forte associada à criptografia (como WPA2/WPA3) é a medida básica essencial para proteger redes Wi-Fi contra acessos não autorizados."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AvançaSim — Simulador de Concursos TI",
+  "description": "Simulador interativo de concursos públicos da banca Instituto Avança São Paulo (Área de TI) com 210 questões comentadas e banco de dados em JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

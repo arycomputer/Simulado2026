@@ -1,0 +1,735 @@
+{
+  "prova": {
+    "id": "amparo-2023",
+    "numero": 1,
+    "titulo": "SAAE de Amparo/SP — 2023",
+    "cargo": "Técnico Suporte em TI",
+    "edital": "Concurso Público 01/2023",
+    "banca": "Instituto Avança São Paulo",
+    "ano": 2023,
+    "totalQuestoes": 40,
+    "questoesAnuladas": 0
+  },
+  "questoes": [
+    {
+      "id": "amparo-2023-q01",
+      "provaId": "amparo-2023",
+      "numero": 1,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 1,
+      "enunciado": "Considerando o texto 'Silêncio', de Clarice Lispector, assinale a alternativa que apresenta corretamente uma característica central de sua construção narrativa.",
+      "alternativas": {
+        "A": "Trata-se de uma crônica jornalística objetiva, em que o narrador relata acontecimentos cotidianos de forma impessoal.",
+        "B": "Apresenta foco narrativo exclusivamente em segunda pessoa, dialogando diretamente com o leitor sobre eventos históricos.",
+        "C": "É uma narrativa introspectiva marcada por uma voz narrativa (narradora) que expressa impressões subjetivas e pessoais diante da solidão da noite.",
+        "D": "Estrutura-se como texto dissertativo-argumentativo, defendendo uma tese científica acerca da poluição sonora urbana.",
+        "E": "Utiliza linguagem estritamente técnica e denotativa para descrever fenômenos acústicos do período noturno."
+      },
+      "comentario": "O texto 'Silêncio', de Clarice Lispector, é uma narrativa introspectiva marcada por uma voz narrativa (narradora) que expressa impressões subjetivas e pessoais diante da solidão da noite."
+    },
+    {
+      "id": "amparo-2023-q02",
+      "provaId": "amparo-2023",
+      "numero": 2,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 1,
+      "enunciado": "Nos trechos 'Os ouvidos se afiam' e 'o corpo todo escuta', retirados do texto, identifica-se predominantemente o emprego de qual figura de linguagem?",
+      "alternativas": {
+        "A": "Metáfora (sentido figurado), atribuindo aos ouvidos a ação de afiar e ao corpo inteiro a função auditiva.",
+        "B": "Pleonasmo vicioso, repetindo ideias equivalentes sem efeito expressivo.",
+        "C": "Eufemismo, suavizando uma informação considerada desagradável ao interlocutor.",
+        "D": "Onomatopeia, reproduzindo graficamente os sons emitidos pelo ambiente noturno.",
+        "E": "Polissíndeto, caracterizado pela repetição enfática de conjunções coordenativas."
+      },
+      "comentario": "Há emprego de metáfora (sentido figurado) em 'Os ouvidos se afiam' (atribuindo aos ouvidos a ação de afiar) e 'o corpo todo escuta' (atribuindo ao corpo inteiro a função auditiva)."
+    },
+    {
+      "id": "amparo-2023-q03",
+      "provaId": "amparo-2023",
+      "numero": 3,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 1,
+      "enunciado": "No contexto da narrativa, a oração condicional 'Se ao menos houvesse o vento' expressa:",
+      "alternativas": {
+        "A": "O desejo da narradora por algum som ou movimento que quebrasse o silêncio incômodo.",
+        "B": "A certeza científica de que ocorrerá uma tempestade durante a madrugada.",
+        "C": "Uma ordem direta dirigida aos elementos da natureza para encerrar a narrativa.",
+        "D": "Uma explicação causal para o funcionamento do sentido da visão no escuro.",
+        "E": "O arrependimento da narradora por ter deixado a janela aberta durante a noite."
+      },
+      "comentario": "A oração condicional 'Se ao menos houvesse o vento' expressa o desejo da narradora por algum som ou movimento que quebrasse o silêncio incômodo."
+    },
+    {
+      "id": "amparo-2023-q04",
+      "provaId": "amparo-2023",
+      "numero": 4,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 1,
+      "enunciado": "Assinale a alternativa que classifica correta e respectivamente as palavras destacadas 'o', 'pior', 'apenas' e 'fuga' (no contexto 'o pior sofrimento é apenas uma fuga'):",
+      "alternativas": {
+        "A": "Pronome demonstrativo; advérbio de intensidade; preposição acidental; adjetivo.",
+        "B": "Artigo definido masculino singular; adjetivo; advérbio de exclusão/limitação; substantivo.",
+        "C": "Artigo indefinido; substantivo; conjunção adversativa; verbo no infinitivo.",
+        "D": "Pronome pessoal oblíquo; adjetivo; conjunção explicativa; substantivo.",
+        "E": "Artigo definido masculino singular; advérbio de modo; preposição essencial; adjetivo."
+      },
+      "comentario": "'o' = artigo definido masculino singular; 'pior' = adjetivo (qualifica 'sofrimento'); 'apenas' = advérbio de exclusão/limitação; 'fuga' = substantivo."
+    },
+    {
+      "id": "amparo-2023-q05",
+      "provaId": "amparo-2023",
+      "numero": 5,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 1,
+      "enunciado": "Classifique correta e respectivamente os pronomes 'te', 'sua' e 'este' (em que 'este' retoma 'o próprio coração'):",
+      "alternativas": {
+        "A": "Pronome reflexivo; pronome demonstrativo; pronome indefinido.",
+        "B": "Pronome pessoal do caso reto; pronome relativo; pronome possessivo.",
+        "C": "Pronome pessoal do caso oblíquo átono (2ª pessoa); pronome possessivo; pronome demonstrativo.",
+        "D": "Pronome de tratamento; pronome indefinido; pronome pessoal oblíquo tônico.",
+        "E": "Pronome possessivo; pronome pessoal oblíquo átono; pronome relativo."
+      },
+      "comentario": "'te' = pronome pessoal do caso oblíquo átono (2ª pessoa); 'sua' = pronome possessivo; 'este' = pronome demonstrativo (retoma 'o próprio coração')."
+    },
+    {
+      "id": "amparo-2023-q06",
+      "provaId": "amparo-2023",
+      "numero": 6,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 1,
+      "enunciado": "Analise as ocorrências verbais a seguir quanto à presença de verbo pronominal:\nI. O vento sopra forte na noite.\nII. Os ouvidos se afiam diante do silêncio.\nIII. A casa permaneceu imóvel.\nEstá correto afirmar que há verbo pronominal em:",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "III, apenas.",
+        "C": "I e II, apenas.",
+        "D": "I, II e III.",
+        "E": "II, apenas."
+      },
+      "comentario": "Apenas em II ('Os ouvidos se afiam') o verbo 'afiar-se' é conjugado com pronome oblíquo átono referente ao mesmo sujeito (verbo pronominal). Em I e III não há pronome ligado ao verbo."
+    },
+    {
+      "id": "amparo-2023-q07",
+      "provaId": "amparo-2023",
+      "numero": 7,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Sobre a colocação pronominal nas frases I ('...ainda se ajeitarão...') e II ('Tenta-se encontrar uma saída.'), assinale a alternativa correta:",
+      "alternativas": {
+        "A": "Em I ocorre próclise atraída pelo advérbio 'ainda'; em II ocorre ênclise no início da oração.",
+        "B": "Em I ocorre mesóclise obrigatória por causa do futuro do presente; em II ocorre próclise.",
+        "C": "Em I ocorre ênclise; em II ocorre próclise facultativa.",
+        "D": "Em ambas as frases ocorre ênclise motivada pela pontuação.",
+        "E": "Em I ocorre próclise indevida; em II deveria haver mesóclise."
+      },
+      "comentario": "Em I ('ainda se ajeitarão'), o pronome 'se' vem antes do verbo atraído pelo advérbio 'ainda' (próclise). Em II ('Tenta-se'), o pronome vem depois do verbo no início da oração (ênclise)."
+    },
+    {
+      "id": "amparo-2023-q08",
+      "provaId": "amparo-2023",
+      "numero": 8,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Assinale a alternativa em que todas as normas de ortografia, acentuação gráfica e emprego do sinal indicativo de crase estão plenamente corretas:",
+      "alternativas": {
+        "A": "Grupos neo-nazistas foram denunciados pela imprensa local.",
+        "B": "Os pólens das flores espalharam-se pelo jardim durante a primavera.",
+        "C": "Sou grato àqueles que confiam em mim.",
+        "D": "Entreguei o relatório técnico diretamente à João.",
+        "E": "O laboratório investiu em pesquisas de bio-química aplicada."
+      },
+      "comentario": "Correta: 'Sou grato àqueles que confiam em mim' (crase obrigatória na contração da preposição 'a', exigida por 'grato', com o pronome 'aqueles'). Erros: neonazistas (sem hífen), polens (sem acento), a João (sem crase antes de masculino), bioquímica (sem hífen)."
+    },
+    {
+      "id": "amparo-2023-q09",
+      "provaId": "amparo-2023",
+      "numero": 9,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Considere os vocábulos 'artimanhas', 'soubéssemos' e 'ambivalência'. Em quais deles observa-se morfema flexional indicador de número plural?",
+      "alternativas": {
+        "A": "Apenas em 'artimanhas'.",
+        "B": "Apenas em 'soubéssemos'.",
+        "C": "Apenas em 'ambivalência'.",
+        "D": "Em 'artimanhas', 'soubéssemos' e 'ambivalência'.",
+        "E": "Em 'artimanhas' e 'soubéssemos', apenas."
+      },
+      "comentario": "Observa-se morfema flexional de número (plural) em 'artimanhas' (-s, plural nominal) e 'soubéssemos' (-mos, desinência número-pessoal de 1ª pessoa do plural). 'Ambivalência' está no singular."
+    },
+    {
+      "id": "amparo-2023-q10",
+      "provaId": "amparo-2023",
+      "numero": 10,
+      "disciplina": "Língua Portuguesa",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "De acordo com as regras vigentes do Acordo Ortográfico quanto ao uso do hífen em palavras compostas por prefixação, assinale a alternativa grafada corretamente:",
+      "alternativas": {
+        "A": "agro-ambiental",
+        "B": "nano-tecnologia",
+        "C": "bio-combustível",
+        "D": "neo-hegelianismo",
+        "E": "luso-descendente"
+      },
+      "comentario": "'neo-hegelianismo' emprega hífen corretamente porque o segundo elemento começa com 'h'. As demais se escrevem juntas: agroambiental, nanotecnologia, biocombustível, lusodescendente."
+    },
+    {
+      "id": "amparo-2023-q11",
+      "provaId": "amparo-2023",
+      "numero": 11,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Uma torneira despeja 20 litros de água em um reservatório em 2 minutos. Utilizando-se 2 torneiras iguais e com a mesma vazão simultaneamente, em quanto tempo será possível encher um tanque de 500 litros?",
+      "alternativas": {
+        "A": "15 minutos",
+        "B": "20 minutos",
+        "C": "25 minutos",
+        "D": "30 minutos",
+        "E": "50 minutos"
+      },
+      "comentario": "1 torneira enche 20 L em 2 min -> vazão = 10 L/min. Com 2 torneiras iguais, vazão = 20 L/min. Para 500 L: Tempo = 500 / 20 = 25 minutos."
+    },
+    {
+      "id": "amparo-2023-q12",
+      "provaId": "amparo-2023",
+      "numero": 12,
+      "disciplina": "Matemática",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Dado o sistema de equações do 1º grau formado por 2x + y = 37 e x + 3y = 56, qual é o valor de x?",
+      "alternativas": {
+        "A": "11",
+        "B": "13",
+        "C": "15",
+        "D": "17",
+        "E": "19"
+      },
+      "comentario": "Isolando y na 1ª equação: y = 37 - 2x. Substituindo na 2ª: x + 3(37 - 2x) = 56 -> x + 111 - 6x = 56 -> -5x = -55 -> x = 11."
+    },
+    {
+      "id": "amparo-2023-q13",
+      "provaId": "amparo-2023",
+      "numero": 13,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Um reservatório cilíndrico possui área da base igual a 2 m² e altura de 150 cm. Qual é o volume total desse cilindro em metros cúbicos?",
+      "alternativas": {
+        "A": "1,5 m³",
+        "B": "2,0 m³",
+        "C": "2,5 m³",
+        "D": "3,0 m³",
+        "E": "30,0 m³"
+      },
+      "comentario": "Convertendo altura para metros: h = 150 cm = 1,5 m. Volume do cilindro: V = Área da base × altura = 2 m² × 1,5 m = 3,0 m³."
+    },
+    {
+      "id": "amparo-2023-q14",
+      "provaId": "amparo-2023",
+      "numero": 14,
+      "disciplina": "Matemática",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Um círculo tem área total de 147 cm². Considerando a aproximação π = 3, qual é a medida do raio (r) desse círculo?",
+      "alternativas": {
+        "A": "5,0 cm",
+        "B": "6,0 cm",
+        "C": "7,0 cm",
+        "D": "8,0 cm",
+        "E": "9,0 cm"
+      },
+      "comentario": "Área do círculo: A = π · r² -> 147 = 3 · r² -> r² = 49 -> r = 7,0 cm."
+    },
+    {
+      "id": "amparo-2023-q15",
+      "provaId": "amparo-2023",
+      "numero": 15,
+      "disciplina": "Matemática",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Um capital de R$ 170.000,00 foi aplicado a uma taxa de juros de 0,5% ao mês. Qual será o valor dos juros obtidos ao final do 1º mês?",
+      "alternativas": {
+        "A": "R$ 580,00",
+        "B": "R$ 750,00",
+        "C": "R$ 800,00",
+        "D": "R$ 850,00",
+        "E": "R$ 1.700,00"
+      },
+      "comentario": "Juros no 1º mês: J = C · i · t = 170.000 × 0,005 × 1 = R$ 850,00."
+    },
+    {
+      "id": "amparo-2023-q16",
+      "provaId": "amparo-2023",
+      "numero": 16,
+      "disciplina": "Informática Básica",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Qual ferramenta de comunicação digital permite o envio e o recebimento de mensagens eletrônicas acompanhadas de arquivos anexos, tais como documentos, planilhas e imagens?",
+      "alternativas": {
+        "A": "Editor de textos locais.",
+        "B": "Planilha eletrônica de cálculos.",
+        "C": "Software de apresentação de slides.",
+        "D": "Correio eletrônico (e-mail).",
+        "E": "Armazenamento local em disco óptico."
+      },
+      "comentario": "O correio eletrônico (e-mail) permite o envio e recebimento de mensagens acompanhadas de arquivos anexos (documentos, planilhas, imagens). As demais descrevem editores de texto, planilhas, nuvem e apresentações."
+    },
+    {
+      "id": "amparo-2023-q17",
+      "provaId": "amparo-2023",
+      "numero": 17,
+      "disciplina": "Informática Básica",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "No Microsoft PowerPoint, qual Modo de Exibição apresenta a hierarquia textual de títulos e tópicos principais dos slides, facilitando o planejamento sequencial do conteúdo?",
+      "alternativas": {
+        "A": "Classificação de Slides.",
+        "B": "Anotações.",
+        "C": "Modo de Exibição de Leitura.",
+        "D": "Estrutura de Tópicos.",
+        "E": "Apresentação de Slides."
+      },
+      "comentario": "No MS PowerPoint, o Modo de Exibição Estrutura de Tópicos exibe a hierarquia textual de títulos e tópicos principais dos slides, facilitando o planejamento sequencial."
+    },
+    {
+      "id": "amparo-2023-q18",
+      "provaId": "amparo-2023",
+      "numero": 18,
+      "disciplina": "Informática Básica",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 2,
+      "enunciado": "Em relação às propriedades e características das pastas no sistema operacional Windows 7, assinale a alternativa que NÃO corresponde a uma propriedade ou característica intrínseca de pastas:",
+      "alternativas": {
+        "A": "Atribuição de nome identificador.",
+        "B": "Organização hierárquica de arquivos.",
+        "C": "Impressão de imagem.",
+        "D": "Indexação para pesquisa.",
+        "E": "Personalização de ícones e modo de exibição."
+      },
+      "comentario": "Pastas no Windows 7 possuem nome, organização, pesquisa e personalização de ícones/exibição. 'Impressão de imagem' não é uma propriedade/característica intrínseca de pastas."
+    },
+    {
+      "id": "amparo-2023-q19",
+      "provaId": "amparo-2023",
+      "numero": 19,
+      "disciplina": "Informática Básica",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "No Microsoft PowerPoint, os efeitos visuais aplicados especificamente na passagem de um slide para o outro (como desvanecimento e dissolução) são denominados:",
+      "alternativas": {
+        "A": "Estilos Rápidos.",
+        "B": "Layouts Mestres.",
+        "C": "Transições.",
+        "D": "Hiperlinks.",
+        "E": "Animações."
+      },
+      "comentario": "Transições são os efeitos visuais aplicados na passagem de um slide para o outro (desvanecimento, dissolução etc.). Efeitos em elementos internos do slide são animações (letra E)."
+    },
+    {
+      "id": "amparo-2023-q20",
+      "provaId": "amparo-2023",
+      "numero": 20,
+      "disciplina": "Informática Básica",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Na guia Página Inicial (grupo Fonte) do Microsoft Word, o ícone representado pela letra 'x' com o número 2 posicionado abaixo da linha de base (x₂) corresponde à formatação:",
+      "alternativas": {
+        "A": "Sobrescrito.",
+        "B": "Tachado.",
+        "C": "Realce de Texto.",
+        "D": "Versalete.",
+        "E": "Subscrito."
+      },
+      "comentario": "O ícone destacado na guia Página Inicial (grupo Fonte) é o 'x' com o número 2 abaixo da linha de base, que representa a formatação 'Subscrito'."
+    },
+    {
+      "id": "amparo-2023-q21",
+      "provaId": "amparo-2023",
+      "numero": 21,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Em sistemas operacionais Linux, qual comando de linha de comando lê dados da entrada padrão (stdin) e os escreve simultaneamente na saída padrão (stdout) e em um ou mais arquivos?",
+      "alternativas": {
+        "A": "tee",
+        "B": "cat",
+        "C": "grep",
+        "D": "chmod",
+        "E": "echo"
+      },
+      "comentario": "No Linux, o comando 'tee' lê da entrada padrão (stdin) e escreve simultaneamente na saída padrão (stdout) e em um ou mais arquivos."
+    },
+    {
+      "id": "amparo-2023-q22",
+      "provaId": "amparo-2023",
+      "numero": 22,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Qual software é um tradicional navegador web e gerenciador de arquivos nativo do ambiente gráfico KDE em distribuições Linux?",
+      "alternativas": {
+        "A": "Gnome",
+        "B": "Shell",
+        "C": "Konqueror",
+        "D": "Unix",
+        "E": "Bash"
+      },
+      "comentario": "Konqueror é um tradicional navegador web e gerenciador de arquivos do ambiente gráfico KDE no Linux. Gnome é ambiente desktop, Unix é SO e Shell é interpretador de comandos."
+    },
+    {
+      "id": "amparo-2023-q23",
+      "provaId": "amparo-2023",
+      "numero": 23,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Sobre o software utilitário Defraggler, desenvolvido pela Piriform para ambiente Windows, assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "É utilizado para desfragmentar discos rígidos e melhorar a organização física dos blocos de arquivos.",
+        "B": "Não possui suporte à desfragmentação de discos rígidos no Windows, atuando exclusivamente como editor de registro.",
+        "C": "Permite analisar a fragmentação de unidades antes de iniciar a reorganização.",
+        "D": "Possibilita desfragmentar arquivos ou pastas específicas individualmente.",
+        "E": "Foi desenvolvido pela mesma empresa responsável pelo utilitário CCleaner."
+      },
+      "comentario": "INCORRETA: O Defraggler é exatamente um software utilitário desenvolvido pela Piriform utilizado para desfragmentar discos rígidos no Windows."
+    },
+    {
+      "id": "amparo-2023-q24",
+      "provaId": "amparo-2023",
+      "numero": 24,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Qual protocolo padrão da Internet é responsável especificamente pelo envio e transmissão de mensagens de correio eletrônico?",
+      "alternativas": {
+        "A": "SMTP (Simple Mail Transfer Protocol)",
+        "B": "SNMP (Simple Network Management Protocol)",
+        "C": "DHCP (Dynamic Host Configuration Protocol)",
+        "D": "FTP (File Transfer Protocol)",
+        "E": "ICMP (Internet Control Message Protocol)"
+      },
+      "comentario": "SMTP (Simple Mail Transfer Protocol) é o protocolo padrão da internet para envio/transmissão de mensagens de correio eletrônico."
+    },
+    {
+      "id": "amparo-2023-q25",
+      "provaId": "amparo-2023",
+      "numero": 25,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "C",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Acerca da norma técnica ISO/IEC 27005, voltada à gestão de riscos de segurança da informação, assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "Fornece diretrizes estruturadas para o processo de gestão de riscos em segurança da informação.",
+        "B": "Apoia os conceitos gerais especificados na família ISO/IEC 27000.",
+        "C": "Garante a eliminação total (100%) de todos os riscos cibernéticos de uma organização.",
+        "D": "Abrange etapas como definição de contexto, identificação, análise, avaliação e tratamento de riscos.",
+        "E": "É aplicável a organizações de diferentes portes e setores."
+      },
+      "comentario": "INCORRETA: A norma ISO/IEC 27005 fornece diretrizes para gestão de riscos de segurança da informação, mas nenhuma metodologia garante a eliminação total (100%) dos riscos."
+    },
+    {
+      "id": "amparo-2023-q26",
+      "provaId": "amparo-2023",
+      "numero": 26,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Em arquitetura de computadores e hardware, assinale a alternativa CORRETA sobre memórias, sinais e métricas:",
+      "alternativas": {
+        "A": "O sinal WR (Write) indica operação exclusiva de leitura na memória principal.",
+        "B": "A memória DRAM é estática e dispensa ciclos de atualização (refresh) por não utilizar capacitores.",
+        "C": "O sinal INTA refere-se à taxa máxima de transferência de vídeo do monitor.",
+        "D": "Throughput representa exclusivamente a capacidade nominal máxima de armazenamento de um disco rígido.",
+        "E": "EEPROM (Electrically Erasable Programmable Read-Only Memory) é uma memória não volátil que pode ser apagada e reprogramada eletronicamente."
+      },
+      "comentario": "EEPROM (Electrically Erasable Programmable Read-Only Memory) é uma memória não volátil que pode ser apagada e reprogramada eletronicamente. Erros: WR é escrita; DRAM é dinâmica (capacitor + transistor); INTA é reconhecimento de interrupção; throughput é taxa de vazão."
+    },
+    {
+      "id": "amparo-2023-q27",
+      "provaId": "amparo-2023",
+      "numero": 27,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Sobre periféricos de impressão e impressoras matriciais, assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "Utilizam uma cabeça de impressão composta por um conjunto de agulhas.",
+        "B": "Permitem a impressão em formulários contínuos e papéis carbonados (múltiplas vias).",
+        "C": "Realizam a transferência da tinta por meio de impacto contra uma fita entintada.",
+        "D": "Operam de modo completamente silencioso, por não haver contato mecânico com o papel.",
+        "E": "Apresentam baixo custo por página impressa em comparação a diversas tecnologias."
+      },
+      "comentario": "INCORRETA: Impressoras matriciais funcionam por impacto de agulhas na fita tintada e são notoriamente barulhentas, não silenciosas."
+    },
+    {
+      "id": "amparo-2023-q28",
+      "provaId": "amparo-2023",
+      "numero": 28,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "No contexto de licenciamento de software livre e código aberto, assinale a alternativa INCORRETA sobre a licença AGPL (GNU Affero General Public License):",
+      "alternativas": {
+        "A": "Foi projetada para assegurar a cooperação da comunidade especialmente em softwares executados em rede/servidores.",
+        "B": "Classifica-se como uma licença permissiva nos mesmos moldes das licenças MIT e BSD.",
+        "C": "Exige a disponibilização do código-fonte modificado aos usuários que interagem com o software via rede.",
+        "D": "É mantida pela Free Software Foundation (FSF).",
+        "E": "Possui caráter recíproco (copyleft forte)."
+      },
+      "comentario": "INCORRETA: A licença AGPL (GNU Affero General Public License) é uma licença copyleft forte (recíproca total), e não uma licença permissiva (como MIT ou BSD)."
+    },
+    {
+      "id": "amparo-2023-q29",
+      "provaId": "amparo-2023",
+      "numero": 29,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 3,
+      "enunciado": "Assinale a alternativa que contém apenas exemplos de softwares (programas de computador), excluindo componentes físicos (hardware):",
+      "alternativas": {
+        "A": "Linux e Adobe Reader.",
+        "B": "Linux e Mouse.",
+        "C": "CD-ROM e Adobe Reader.",
+        "D": "Mouse e CD-ROM.",
+        "E": "Placa-mãe e Linux."
+      },
+      "comentario": "Linux (sistema operacional) e Adobe Reader (leitor de PDF) são softwares (programas). CD-ROM e Mouse são componentes físicos (hardware)."
+    },
+    {
+      "id": "amparo-2023-q30",
+      "provaId": "amparo-2023",
+      "numero": 30,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "De acordo com a classificação clássica entre Software Básico e Software Aplicativo adotada pela banca, assinale a alternativa que associa corretamente MS-Word, Android, JAVA e Unix:",
+      "alternativas": {
+        "A": "MS-Word: Software Aplicativo; Android: Software Básico; JAVA: Software Básico; Unix: Software Básico.",
+        "B": "MS-Word: Software Básico; Android: Software Aplicativo; JAVA: Software Aplicativo; Unix: Software Básico.",
+        "C": "MS-Word: Software Aplicativo; Android: Software Básico; JAVA: Software Aplicativo; Unix: Software Aplicativo.",
+        "D": "Todos são classificados como Softwares Aplicativos.",
+        "E": "Todos são classificados como Softwares Básicos."
+      },
+      "comentario": "MS-Word = Software Aplicativo; Android = Sistema Operacional (Software Básico); JAVA = Plataforma/Linguagem de programação (classificada pela banca como Software Básico); Unix = Sistema Operacional (Software Básico)."
+    },
+    {
+      "id": "amparo-2023-q31",
+      "provaId": "amparo-2023",
+      "numero": 31,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Sobre o modelo de distribuição de software conhecido como Shareware, assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "Permite que o usuário avalie o programa antes de decidir pela compra da licença.",
+        "B": "Costuma impor prazo de expiração ou limitação de recursos após o período de testes.",
+        "C": "Exige pagamento ao detentor dos direitos para utilização irrestrita e permanente.",
+        "D": "É distribuído de forma irrestritamente gratuita, definitiva e sem restrições de uso, dispensando qualquer pagamento posterior.",
+        "E": "Diferencia-se do Freeware justamente pela cobrança após o período de avaliação."
+      },
+      "comentario": "INCORRETA: Software Shareware é distribuído gratuitamente apenas por tempo limitado ou com funcionalidades restritas para avaliação, exigindo pagamento posterior para uso completo."
+    },
+    {
+      "id": "amparo-2023-q32",
+      "provaId": "amparo-2023",
+      "numero": 32,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Qual linguagem/ambiente da Microsoft ficou amplamente conhecido pelo desenvolvimento rápido de aplicações (RAD) desktop Windows com interface gráfica de usuário (GUI)?",
+      "alternativas": {
+        "A": "COBOL",
+        "B": "Assembly",
+        "C": "Fortran",
+        "D": "Visual Basic",
+        "E": "Prolog"
+      },
+      "comentario": "O Visual Basic foi amplamente utilizado para desenvolvimento rápido de aplicações (RAD) desktop Windows com interface gráfica de usuário (GUI)."
+    },
+    {
+      "id": "amparo-2023-q33",
+      "provaId": "amparo-2023",
+      "numero": 33,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Qual linguagem de script é interpretada no lado do servidor (server-side), sendo amplamente empregada no desenvolvimento de aplicações web dinâmicas e integrada a diversos SGBDs?",
+      "alternativas": {
+        "A": "HTML",
+        "B": "CSS",
+        "C": "SVG",
+        "D": "PHP",
+        "E": "XML"
+      },
+      "comentario": "PHP é uma linguagem de script interpretada no lado do servidor (server-side), amplamente empregada no desenvolvimento de aplicações web dinâmicas e integrada a diversos SGBDs."
+    },
+    {
+      "id": "amparo-2023-q34",
+      "provaId": "amparo-2023",
+      "numero": 34,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "D",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Qual ferramenta da suíte Microsoft Office atua como um Sistema Gerenciador de Banco de Dados (SGBD) relacional voltado principalmente para ambientes desktop Windows?",
+      "alternativas": {
+        "A": "Microsoft Word",
+        "B": "Microsoft PowerPoint",
+        "C": "Microsoft Outlook",
+        "D": "Microsoft Access",
+        "E": "Microsoft Publisher"
+      },
+      "comentario": "O Microsoft Access é um Sistema Gerenciador de Banco de Dados (SGBD) relacional voltado principalmente para ambientes desktop Windows."
+    },
+    {
+      "id": "amparo-2023-q35",
+      "provaId": "amparo-2023",
+      "numero": 35,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Qual linguagem multiparadigma (orientada a objetos) foi desenvolvida pela Microsoft como pilar da plataforma .NET, sendo utilizada em aplicações desktop, web (ASP.NET), mobile e jogos (Unity)?",
+      "alternativas": {
+        "A": "Pascal",
+        "B": "Perl",
+        "C": "Bash",
+        "D": "SQL",
+        "E": "C#"
+      },
+      "comentario": "C# é uma linguagem multiparadigma (orientada a objetos) desenvolvida pela Microsoft para a plataforma .NET, usada em aplicações desktop, web (ASP.NET), mobile e jogos (Unity)."
+    },
+    {
+      "id": "amparo-2023-q36",
+      "provaId": "amparo-2023",
+      "numero": 36,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "A respeito do dispositivo de rede conhecido como Bridge (ponte), assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "Opera na Camada 3 (Rede) do modelo OSI, realizando roteamento exclusivamente por endereços IP.",
+        "B": "Atua na Camada 2 (Enlace de Dados) do modelo OSI.",
+        "C": "Filtra e encaminha quadros de dados com base no endereço físico (MAC).",
+        "D": "Auxilia na segmentação de domínios de colisão em redes locais.",
+        "E": "Pode interligar dois segmentos de rede local Ethernet."
+      },
+      "comentario": "INCORRETA: Bridges (pontes) operam na Camada 2 (Enlace de Dados) do modelo OSI, filtrando e encaminhando quadros com base no endereço MAC, e não na Camada 3."
+    },
+    {
+      "id": "amparo-2023-q37",
+      "provaId": "amparo-2023",
+      "numero": 37,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "B",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Em redes de computadores e serviços de rede, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "A arquitetura cliente-servidor caracteriza-se por administração totalmente descentralizada e ausência de servidores dedicados.",
+        "B": "O servidor web processa requisições HTTP/HTTPS enviadas pelos navegadores clientes.",
+        "C": "O protocolo FTP é utilizado exclusivamente para gerenciar filas de impressão na rede.",
+        "D": "O servidor de impressão tem como função principal armazenar e transferir páginas HTML via protocolo HTTP.",
+        "E": "Navegadores web comunicam-se com servidores web utilizando exclusivamente o protocolo POP3."
+      },
+      "comentario": "O servidor web processa requisições HTTP/HTTPS enviadas pelos navegadores clientes. Erros: cliente-servidor tem administração centralizada; FTP transfere arquivos; servidor de impressão gerencia filas de impressão."
+    },
+    {
+      "id": "amparo-2023-q38",
+      "provaId": "amparo-2023",
+      "numero": 38,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Sobre a classificação das redes de computadores quanto à abrangência geográfica, assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "A rede WAN (Wide Area Network) restringe-se à interligação de computadores localizados dentro de uma mesma sala ou prédio.",
+        "B": "A rede LAN (Local Area Network) interliga dispositivos em áreas restritas, como escritórios ou edifícios.",
+        "C": "A rede MAN (Metropolitan Area Network) abrange áreas de porte metropolitano, como uma cidade.",
+        "D": "A rede WAN conecta redes geograficamente distantes, podendo abranger países e continentes.",
+        "E": "A Internet é o maior exemplo mundial de interconexão em escala WAN."
+      },
+      "comentario": "INCORRETA: A rede WAN (Wide Area Network) abrange grandes áreas geográficas (países/continentes). A interligação em uma mesma estrutura/prédio é característica da LAN."
+    },
+    {
+      "id": "amparo-2023-q39",
+      "provaId": "amparo-2023",
+      "numero": 39,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "E",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Acerca dos meios de transmissão guiados, qual característica descreve corretamente os cabos de fibra óptica?",
+      "alternativas": {
+        "A": "Conduzem sinais elétricos por meio de pares de cobre trançados.",
+        "B": "Sofrem forte atenuação causada por interferências eletromagnéticas de motores elétricos.",
+        "C": "Apresentam elevado risco de faísca e ignição em ambientes industriais.",
+        "D": "São facilmente interceptados por indução magnética externa sem necessidade de contato físico.",
+        "E": "Conduzem pulsos de luz (não eletricidade), sendo imunes a interferências eletromagnéticas, sem risco de faísca/ignição e muito difíceis de interceptar."
+      },
+      "comentario": "Cabos de fibra óptica conduzem pulsos de luz (não eletricidade), sendo imunes a interferências eletromagnéticas, sem risco de faísca/ignição e muito difíceis de interceptar."
+    },
+    {
+      "id": "amparo-2023-q40",
+      "provaId": "amparo-2023",
+      "numero": 40,
+      "disciplina": "Conhecimentos Específicos",
+      "gabarito": "A",
+      "anulada": false,
+      "paginaPdf": 4,
+      "enunciado": "Sobre o modelo de referência OSI (Open Systems Interconnection), assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "O modelo OSI é composto por apenas 4 camadas: Acesso à Rede, Internet, Transporte e Aplicação.",
+        "B": "O modelo OSI possui 7 camadas bem definidas.",
+        "C": "A Camada Física trata da transmissão de bits brutos pelo meio físico.",
+        "D": "A Camada de Transporte é responsável pela comunicação fim a fim entre processos.",
+        "E": "A Camada de Aplicação fornece interface direta aos serviços de rede utilizados pelos aplicativos."
+      },
+      "comentario": "INCORRETA: O modelo OSI possui 7 camadas (Física, Enlace, Rede, Transporte, Sessão, Apresentação e Aplicação). As 4 camadas citadas pertencem ao modelo TCP/IP."
+    }
+  ]
+}
