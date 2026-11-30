@@ -6,7 +6,6 @@ interface FormattedTextProps {
 }
 
 export const FormattedText: React.FC<FormattedTextProps> = ({ text, className = '' }) => {
-  // Split fenced code blocks ```lang ... ```
   const blocks = text.split(/(```[\s\S]*?```)/g);
 
   return (
@@ -17,7 +16,7 @@ export const FormattedText: React.FC<FormattedTextProps> = ({ text, className = 
           return (
             <pre
               key={idx}
-              className="overflow-x-auto rounded-lg border border-slate-200 bg-slate-900 px-4 py-3 font-mono text-xs sm:text-sm leading-relaxed text-slate-100"
+              className="overflow-x-auto rounded-lg border border-slate-200 bg-slate-900 px-4 py-3 font-mono text-xs sm:text-sm leading-relaxed text-slate-100 dark:border-slate-700 dark:bg-slate-950"
             >
               <code>{inner.trim()}</code>
             </pre>
@@ -37,7 +36,7 @@ export const FormattedText: React.FC<FormattedTextProps> = ({ text, className = 
                       return (
                         <code
                           key={pIdx}
-                          className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[0.88em] text-slate-900 border border-slate-200"
+                          className="rounded border border-slate-200 bg-slate-100 px-1.5 py-0.5 font-mono text-[0.88em] text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
                         >
                           {part.slice(1, -1)}
                         </code>

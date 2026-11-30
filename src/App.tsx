@@ -12,29 +12,67 @@ import type {
   Questao,
   TentativaSimulado,
 } from './types.ts';
-import { TopBar, type AppView } from './components/TopBar.tsx';
+import { TopBar, type AppView, type ThemeMode } from './components/TopBar.tsx';
 import { ProvasHomeView, type SimuladoConfig } from './components/ProvasHomeView.tsx';
 import { SimuladorView } from './components/SimuladorView.tsx';
 import { BancoQuestoesView } from './components/BancoQuestoesView.tsx';
 import { DesempenhoView } from './components/DesempenhoView.tsx';
 import { PdfViewerModal } from './components/PdfViewerModal.tsx';
 import { QuestionEditorModal } from './components/QuestionEditorModal.tsx';
+import { useSpeechPtBr } from './hooks/useSpeechPtBr.ts';
+
+function getInitialTheme(): ThemeMode {
+  try {
+    const saved = localStorage.getItem('avancasim-theme');
+    if (saved === 'dark' || saved === 'light') return saved;
+    if (
+      typeof window !== 'undefined' &&
+      window.matchMedia &&
+      window.matchMedia('(prefers-color-scheme: dark)').matches
+    ) {
+      return 'dark';
+    }
+  } catch {
+    // Ignore storage errors
+  }
+  return 'light';
+}
 
 export default function App() {
   const [db, setDb] = useState<DatabasePayload | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
+  const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
   const [activeView, setActiveView] = useState<AppView>('provas');
   const [activeConfig, setActiveConfig] = useState<SimuladoConfig | null>(null);
   const [reviewAttempt, setReviewAttempt] = useState<TentativaSimulado | null>(null);
   const [questoesProvaFilter, setQuestoesProvaFilter] = useState<string>('todas');
+  const [questoesDisciplinaFilter, setQuestoesDisciplinaFilter] = useState<'Todas' | Disciplina>(
+    'Todas',
+  );
 
   const [pdfModalOpen, setPdfModalOpen] = useState(false);
   const [pdfPage, setPdfPage] = useState(1);
 
   const [editorOpen, setEditorOpen] = useState(false);
   const [editingQuestion, setEditingQuestion] = useState<Questao | null>(null);
+
+  const speech = useSpeechPtBr();
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (theme === 'dark') {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+    try {
+      localStorage.setItem('avancasim-theme', theme);
+    } catch {
+      // Ignore storage errors
+    }
+  }, [theme]);
 
   const fetchDatabase = useCallback(async () => {
     try {
@@ -57,7 +95,12 @@ export default function App() {
     void fetchDatabase();
   }, [fetchDatabase]);
 
+  const handleToggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  };
+
   const handleStartSimulado = (config: SimuladoConfig) => {
+    speech.stop();
     setReviewAttempt(null);
     setActiveConfig(config);
     setActiveView('simulador');
@@ -181,37 +224,40 @@ export default function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 transition-colors duration-150 dark:bg-slate-950 dark:text-slate-100">
       <TopBar
         activeView={activeView}
         onNavigate={(view) => {
+          speech.stop();
           setActiveView(view);
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
         onQuickStart={handleQuickStart}
         hasActiveSimulado={Boolean(activeConfig || reviewAttempt)}
+        theme={theme}
+        onToggleTheme={handleToggleTheme}
       />
 
       <main className="flex-1">
         {loading ? (
           <div className="mx-auto max-w-[1280px] space-y-6 px-4 py-10 sm:px-6">
-            <div className="h-8 w-64 animate-pulse rounded-lg bg-slate-200" />
+            <div className="h-8 w-64 animate-pulse rounded-lg bg-slate-200 dark:bg-slate-800" />
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
-              <div className="h-64 animate-pulse rounded-xl bg-slate-200 lg:col-span-5" />
-              <div className="h-64 animate-pulse rounded-xl bg-slate-200 lg:col-span-7" />
+              <div className="h-64 animate-pulse rounded-xl bg-slate-200 dark:bg-slate-800 lg:col-span-5" />
+              <div className="h-64 animate-pulse rounded-xl bg-slate-200 dark:bg-slate-800 lg:col-span-7" />
             </div>
           </div>
         ) : loadError || !db ? (
           <div className="mx-auto max-w-[680px] px-4 py-16 text-center">
-            <div className="rounded-xl border border-red-200 bg-white p-8">
-              <h1 className="font-display text-xl font-bold text-slate-900">
+            <div className="rounded-xl border border-red-200 bg-white p-8 dark:border-red-900/60 dark:bg-slate-900">
+              <h1 className="font-display text-xl font-bold text-slate-900 dark:text-slate-100">
                 Erro ao carregar o banco de questões
               </h1>
-              <p className="mt-2 text-sm text-slate-600">{loadError}</p>
+              <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{loadError}</p>
               <button
                 type="button"
                 onClick={() => void fetchDatabase()}
-                className="mt-5 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-800"
+                className="mt-5 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500"
               >
                 Tentar novamente
               </button>
@@ -227,8 +273,10 @@ export default function App() {
                 favoritos={db.favoritos}
                 onStartSimulado={handleStartSimulado}
                 onOpenPdf={handleOpenPdf}
-                onGoToQuestoes={(provaId) => {
+                onGoToQuestoes={(provaId, disciplina) => {
+                  speech.stop();
                   setQuestoesProvaFilter(provaId || 'todas');
+                  setQuestoesDisciplinaFilter(disciplina || 'Todas');
                   setActiveView('questoes');
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
@@ -242,6 +290,7 @@ export default function App() {
                 provas={db.provas}
                 questoes={db.questoes}
                 favoritos={db.favoritos}
+                speech={speech}
                 onToggleFavorito={(id) => void handleToggleFavorito(id)}
                 onFinishAttempt={handleFinishAttempt}
                 onStartSimulado={handleStartSimulado}
@@ -252,6 +301,7 @@ export default function App() {
                 onOpenPdf={handleOpenPdf}
                 onGoToProvas={() => setActiveView('provas')}
                 onClearActive={() => {
+                  speech.stop();
                   setActiveConfig(null);
                   setReviewAttempt(null);
                 }}
@@ -260,11 +310,13 @@ export default function App() {
 
             {activeView === 'questoes' && (
               <BancoQuestoesView
-                key={questoesProvaFilter}
+                key={`${questoesProvaFilter}-${questoesDisciplinaFilter}`}
                 provas={db.provas}
                 questoes={db.questoes}
                 favoritos={db.favoritos}
+                speech={speech}
                 initialProvaFilter={questoesProvaFilter}
+                initialDisciplinaFilter={questoesDisciplinaFilter}
                 onToggleFavorito={(id) => void handleToggleFavorito(id)}
                 onEditQuestion={(q) => {
                   setEditingQuestion(q);
@@ -287,6 +339,7 @@ export default function App() {
                 historico={db.historico}
                 favoritos={db.favoritos}
                 onReviewAttempt={(attempt) => {
+                  speech.stop();
                   setActiveConfig(null);
                   setReviewAttempt(attempt);
                   setActiveView('simulador');
@@ -301,15 +354,15 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-slate-200 bg-white py-5">
-        <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-4 px-4 text-xs text-slate-500 sm:px-6">
+      <footer className="border-t border-slate-200 bg-white py-5 dark:border-slate-800 dark:bg-slate-900">
+        <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-4 px-4 text-xs text-slate-500 dark:text-slate-400 sm:px-6">
           <span>
             AvançaSim · Caderno de Questões Resolvidas e Comentadas (Instituto Avança São Paulo — TI)
           </span>
           <button
             type="button"
             onClick={() => handleOpenPdf(1)}
-            className="font-medium text-slate-700 hover:text-slate-900 hover:underline"
+            className="font-medium text-slate-700 hover:text-slate-900 hover:underline dark:text-slate-300 dark:hover:text-slate-100"
           >
             Consultar PDF Original
           </button>
